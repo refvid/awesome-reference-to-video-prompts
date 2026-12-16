@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#sommaire)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#sommaire)
 
-71 prompts testés pour des vidéos IA qui gardent **le même personnage, animal ou produit dans chaque plan**. Chaque entrée donne le prompt, les photos de référence utilisées, le clip final et les réglages, et chaque clip a vraiment été généré avec ce prompt exact.
+77 prompts testés pour des vidéos IA qui gardent **le même personnage, animal ou produit dans chaque plan**. Chaque entrée donne le prompt, les photos de référence utilisées, le clip final et les réglages, et chaque clip a vraiment été généré avec ce prompt exact.
 
 Reference-to-video : vous donnez au modèle quelques photos de votre sujet et il garde ce visage, ce pelage ou ce produit identique sur tout le clip. Ces prompts fonctionnent avec Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu et d'autres modèles reference-to-video ; `[1]`, `[2]` désignent le premier et le deuxième jeu de photos de référence.
 
@@ -18,11 +18,16 @@ GitHub n'affiche que des images fixes. Tous les clips se lisent dans la [galerie
 
 ## Sommaire
 
-<details><summary><b>Produits</b> (26)</summary>
+<details><summary><b>Produits</b> (32)</summary>
 
+- [Bracelet au poignet](#bracelet-au-poignet)
+- [Bougie à la maison](#bougie-à-la-maison)
 - [Virée cinéma](#virée-cinéma)
+- [Vêtement porté](#vêtement-porté)
+- [Boucles portées](#boucles-portées)
 - [Pub culinaire](#pub-culinaire)
 - [Sac en ville](#sac-en-ville)
+- [Déco au soleil](#déco-au-soleil)
 - [Boisson glacée](#boisson-glacée)
 - [Bijou porté](#bijou-porté)
 - [Bijou scintillant](#bijou-scintillant)
@@ -45,6 +50,7 @@ GitHub n'affiche que des images fixes. Tous les clips se lisent dans la [galerie
 - [Texture de soin](#texture-de-soin)
 - [Pub sneakers](#pub-sneakers)
 - [Révélation tech](#révélation-tech)
+- [Tote bag au marché](#tote-bag-au-marché)
 - [Montre en macro](#montre-en-macro)
 
 </details>
@@ -117,6 +123,42 @@ GitHub n'affiche que des images fixes. Tous les clips se lisent dans la [galerie
 
 Publicités et présentations à partir des photos d'un produit.
 
+### Bracelet au poignet
+
+<p>
+<a href="https://refvid.com/fr/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="un bracelet chaîne trombone doré avec une médaille gravée, au poignet posé sur du lin"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> votre bracelet<br><br>
+<b>Photos de référence</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="Photo de référence: Bracelet au poignet"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="Photo de référence: Bracelet au poignet"><br><br>
+<a href="https://refvid.com/fr/bracelet-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Gros plan : le poignet d’une femme à la manucure naturelle et discrète, portant [1], le bracelet exactement comme sur les images, repose sur du lin crème et tourne lentement vers la caméra, le bracelet glissant doucement et accrochant de petits éclats de la lumière chaude de la fenêtre. Faible profondeur de champ, léger travelling avant lent, élégant et naturel.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>Le bracelet est porté à un poignet qui tourne vers la caméra : ajoutez-le posé à plat avec le fermoir visible, un gros plan de la breloque ou de la gravure, et une photo au poignet pour que sa taille soit juste.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence du bracelet LINEA (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
+
+### Bougie à la maison
+
+<p>
+<a href="https://refvid.com/fr/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="une bougie en pot de verre ambré allumée sur une table d’appoint en bois, dans un salon chaleureux le soir"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> votre bougie<br><br>
+<b>Photos de référence</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="Photo de référence: Bougie à la maison"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="Photo de référence: Bougie à la maison"><br><br>
+<a href="https://refvid.com/fr/candle-product-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Un salon chaleureux le soir : [1], exactement comme sur les images, est allumée sur une table d’appoint en bois à côté d’une petite pile de livres, sa flamme vacillant doucement. La caméra glisse lentement vers elle et s’arrête, l’étiquette nette et face à la caméra. Lumière chaude de lampe, bokeh doux à l’arrière-plan, faible profondeur de champ, calme et naturel.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>La caméra finit tout près de l’étiquette d’une bougie allumée : ajoutez une photo de face où chaque mot de l’étiquette est net, puis une vue de trois quarts du pot ou de la boîte, légèrement en plongée, pour que la cire et la mèche gardent leur forme.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence de la bougie WILLOW (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
+
 ### Virée cinéma
 
 <p>
@@ -135,6 +177,42 @@ Plan 2: [1] passe lentement tout près de la caméra sur la même route, la lumi
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>La caméra suit votre voiture de profil puis la laisse passer tout près, donc un profil complet avec toutes les roues dans le cadre compte le plus ; ajoutez une vue de trois quarts avant pour que la calandre, les phares et la teinte restent justes.<br><br><sub>Réalisé avec RefVid sur Kling 3.0 Omni à partir de 4 photos de référence de VELA (un sujet généré par IA), avec le prompt de ce modèle.</sub></details>
+
+### Vêtement porté
+
+<p>
+<a href="https://refvid.com/fr/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="un modèle en sweat à capuche anthracite avec un grand imprimé au dos, tournant dans un studio lumineux"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> ton vêtement<br><br>
+<b>Photos de référence</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="Photo de référence: Vêtement porté"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="Photo de référence: Vêtement porté"><br><br>
+<a href="https://refvid.com/fr/clothing-on-model-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Un modèle portant [1], le vêtement exactement comme sur les images, avec un pantalon neutre et sobre, se tient dans un studio blanc cassé lumineux sans raccord et tourne lentement sur place, de face vers le profil, puis de dos et de nouveau de face, les bras détendus pour que les manches, l’ourlet et l’impression restent visibles. Caméra à hauteur de poitrine, cadrage de la tête aux genoux, plan fixe, lumière du jour douce et uniforme, détails du tissu nets.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>Ajoute le vêtement à partir de 2 à 4 photos, la face d’abord, puis le dos et un gros plan de l’impression ou du tissu ; photos à plat, sur cintre ou sur mannequin, tout fonctionne.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence du sweat à capuche SUMMIT (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
+
+### Boucles portées
+
+<p>
+<a href="https://refvid.com/fr/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="une créole dorée avec une perle pendante portée à l’oreille, à la lumière d’une fenêtre"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> vos boucles d’oreilles<br><br>
+<b>Photos de référence</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="Photo de référence: Boucles portées"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="Photo de référence: Boucles portées"><br><br>
+<a href="https://refvid.com/fr/earrings-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Gros plan sur l’oreille et la mâchoire d’une femme, les cheveux glissés derrière l’oreille, portant [1], les boucles exactement comme sur les images. Elle tourne lentement la tête vers une fenêtre et la boucle se balance doucement, accrochant de petits éclats de la lumière chaude du jour. Yeux hors champ, faible profondeur de champ, léger travelling avant lent, élégant et naturel.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>La boucle est portée au lobe pendant que la tête tourne : ajoutez la paire posée à plat, de face d’abord, plus une photo d’une boucle portée ou tenue près de l’oreille pour que sa taille et sa façon de tomber soient justes.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence des boucles d’oreilles IRIS (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
 
 ### Pub culinaire
 
@@ -172,6 +250,24 @@ Une femme en trench crème marche dans une rue ensoleillée en portant [1] au br
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>Le sac se balance à hauteur de hanche à côté de la caméra pendant tout le plan, donc on voit sa face et son flanc : photographiez la face avec les ferrures nettes, le flanc, et une vue avec la bandoulière ou l’anse sur toute sa longueur.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence de MARA (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
+
+### Déco au soleil
+
+<p>
+<a href="https://refvid.com/fr/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="un coussin en lin brodé vert sauge sur un canapé crème dans un salon ensoleillé"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> votre objet<br><br>
+<b>Photos de référence</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="Photo de référence: Déco au soleil"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="Photo de référence: Déco au soleil"><br><br>
+<a href="https://refvid.com/fr/home-decor-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Un salon calme et ensoleillé : la caméra glisse lentement le long d’un accoudoir de canapé en lin et d’un olivier en pot vers [1], exactement comme sur les images, posé sur un canapé crème près de la fenêtre, et s’arrête dessus, chaque détail net, douce lumière du matin et ombres légères de feuilles qui passent dessus. Faible profondeur de champ, calme et naturel.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>La caméra traverse la pièce et s’arrête sur votre objet : ajoutez une photo de face avec le motif ou le veinage net, puis une vue de trois quarts pour que sa profondeur, ses bords et sa taille tiennent quand la caméra arrive.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence du coussin SAGE (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
 
 ### Boisson glacée
 
@@ -577,6 +673,24 @@ Plan 2: Gros plan sur [1] qui se pose en pleine foulée sur le bitume, un peu de
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>La lumière dessine d’abord la silhouette, puis la caméra décrit un arc pour finir de face : donnez une photo de face bien droite, écran ou logo visible, et une vue de biais qui montre les arêtes, les ports et la finition du boîtier.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence de PULSE (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
+
+### Tote bag au marché
+
+<p>
+<a href="https://refvid.com/fr/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="un tote en toile naturelle avec un imprimé de blé noir, porté à l’épaule dans un marché ensoleillé"></a>
+<b>Modèle</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> votre tote bag<br><br>
+<b>Photos de référence</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="Photo de référence: Tote bag au marché"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="Photo de référence: Tote bag au marché"><br><br>
+<a href="https://refvid.com/fr/tote-bag-video"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Une femme en T-shirt blanc uni et jean clair traverse un marché en plein air ensoleillé en portant [1] à l’épaule, le sac et l’imprimé exactement comme sur les images. La caméra la suit de côté à hauteur de hanche pour que la face de [1] reste centrée et nette, se balançant doucement à chaque pas, son visage hors champ. Lumière dorée de fin de journée, faible profondeur de champ, style pub lifestyle.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>Le tote se balance à la hanche, face à la caméra : ajoutez une photo de face, à plat, avec tout l’imprimé net, puis une photo du sac porté à l’épaule pour que la longueur des anses et la taille du sac soient justes.<br><br><sub>Réalisé avec RefVid sur Kling 4 à partir de 2 photos de référence du tote FIELD (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
 
 ### Montre en macro
 

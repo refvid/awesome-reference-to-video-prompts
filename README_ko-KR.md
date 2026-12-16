@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#목차)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#목차)
 
-**모든 장면에서 같은 인물·반려동물·제품을 유지하는** AI 영상용 검증된 프롬프트 71개. 항목마다 프롬프트, 사용한 참조 사진, 완성 클립, 설정이 있고, 모든 클립은 그 프롬프트 그대로 실제로 생성했습니다.
+**모든 장면에서 같은 인물·반려동물·제품을 유지하는** AI 영상용 검증된 프롬프트 77개. 항목마다 프롬프트, 사용한 참조 사진, 완성 클립, 설정이 있고, 모든 클립은 그 프롬프트 그대로 실제로 생성했습니다.
 
 Reference-to-video는 피사체 사진 몇 장을 모델에 주면 그 얼굴·털·제품을 클립 전체에서 똑같이 유지하는 방식입니다. 이 프롬프트는 Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu 등 reference-to-video 모델에서 쓸 수 있습니다. `[1]`, `[2]`는 첫 번째·두 번째 참조 사진 묶음입니다.
 
@@ -18,11 +18,16 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 
 ## 목차
 
-<details><summary><b>제품</b> (26)</summary>
+<details><summary><b>제품</b> (32)</summary>
 
+- [손목 위의 팔찌](#손목-위의-팔찌)
+- [집 안의 캔들](#집-안의-캔들)
 - [시네마틱 드라이브](#시네마틱-드라이브)
+- [모델 착용 의류](#모델-착용-의류)
+- [귀걸이 착용](#귀걸이-착용)
 - [푸드 광고](#푸드-광고)
 - [핸드백 스트리트](#핸드백-스트리트)
+- [햇살 드는 방의 홈 데코](#햇살-드는-방의-홈-데코)
 - [아이스 음료](#아이스-음료)
 - [손에 낀 주얼리](#손에-낀-주얼리)
 - [주얼리 반짝임](#주얼리-반짝임)
@@ -45,6 +50,7 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 - [스킨케어 텍스처](#스킨케어-텍스처)
 - [스니커즈 광고](#스니커즈-광고)
 - [테크 리빌](#테크-리빌)
+- [마켓 속 토트백](#마켓-속-토트백)
 - [시계 매크로](#시계-매크로)
 
 </details>
@@ -117,6 +123,42 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 
 제품 하나의 사진으로 만드는 광고와 쇼케이스.
 
+### 손목 위의 팔찌
+
+<p>
+<a href="https://refvid.com/ko/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="리넨 위 손목에 찬, 각인 원판이 달린 골드 페이퍼클립 체인 팔찌"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 1:1 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 팔찌<br><br>
+<b>참조 사진</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="참조 사진: 손목 위의 팔찌"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="참조 사진: 손목 위의 팔찌"><br><br>
+<a href="https://refvid.com/ko/bracelet-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+클로즈업: 부드러운 내추럴 네일의 여성 손목이 [1]을(를) 차고(팔찌는 이미지와 똑같아요) 크림색 리넨 위에 놓여 천천히 카메라 쪽으로 돌아가요. 팔찌가 부드럽게 미끄러지며 따뜻한 창가 빛에 작게 반짝여요. 얕은 피사계 심도, 잔잔하고 느린 푸시인, 우아하고 자연스러운 분위기.
+```
+
+<details><summary>잘 되는 사진</summary><br>팔찌가 카메라 쪽으로 돌아가는 손목에 채워지니, 잠금장치가 보이게 평평하게 펼친 사진, 참이나 각인의 클로즈업, 그리고 크기가 제대로 보이도록 손목에 찬 사진을 한 장 넣어 주세요.<br><br><sub>LINEA 팔찌(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
+
+### 집 안의 캔들
+
+<p>
+<a href="https://refvid.com/ko/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="아늑한 저녁 방, 나무 사이드 테이블 위에서 타오르는 호박색 유리병 캔들"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 16:9 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 캔들<br><br>
+<b>참조 사진</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="참조 사진: 집 안의 캔들"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="참조 사진: 집 안의 캔들"><br><br>
+<a href="https://refvid.com/ko/candle-product-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+아늑한 저녁 거실: 이미지와 똑같은 [1]이(가) 작게 쌓인 책 옆 나무 사이드 테이블 위에서 불을 밝히고, 불꽃이 부드럽게 일렁여요. 카메라가 천천히 미끄러지듯 다가가 라벨이 선명하게 카메라 정면을 향한 채 멈춰요. 따뜻한 램프 조명, 뒤로 부드러운 보케, 얕은 피사계 심도, 차분하고 자연스러운 분위기.
+```
+
+<details><summary>잘 되는 사진</summary><br>카메라가 불 밝힌 캔들의 라벨에 가까이 다가가며 끝나니, 라벨 글자가 모두 선명한 정면 사진을 넣고, 병이나 틴을 살짝 위에서 비스듬히 찍은 사진을 더해 주세요. 그래야 왁스와 심지의 모양이 유지돼요.<br><br><sub>WILLOW 캔들(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
+
 ### 시네마틱 드라이브
 
 <p>
@@ -135,6 +177,42 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 ```
 
 <details><summary>잘 되는 사진</summary><br>카메라가 차 옆을 따라가다가 바로 앞을 지나가게 하므로, 바퀴가 모두 나온 완전한 측면 사진이 가장 중요해요. 그릴, 헤드라이트, 차체 색이 정확하도록 앞쪽 45도 사진도 더해 주세요.<br><br><sub>이 템플릿의 프롬프트를 사용해, VELA(AI로 만든 피사체)의 참조 사진 4장으로 Kling 3.0 Omni 모델에서 RefVid로 제작했어요.</sub></details>
+
+### 모델 착용 의류
+
+<p>
+<a href="https://refvid.com/ko/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="등에 큰 프린트가 있는 차콜 후디를 입고 밝은 스튜디오에서 도는 모델"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 9:16 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 옷<br><br>
+<b>참조 사진</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="참조 사진: 모델 착용 의류"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="참조 사진: 모델 착용 의류"><br><br>
+<a href="https://refvid.com/ko/clothing-on-model-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+[1]을(를) 입은 모델(옷은 이미지 그대로), 무난한 무채색 바지 차림으로 밝고 이음매 없는 오프화이트 스튜디오에 서서 앞에서 옆으로, 뒤로, 다시 앞으로 제자리에서 천천히 돈다. 팔은 편하게 내려 소매, 밑단, 프린트가 계속 보인다. 카메라는 가슴 높이에서 머리부터 무릎까지 담고 고정, 부드럽고 고른 자연광, 선명한 원단 디테일.
+```
+
+<details><summary>잘 되는 사진</summary><br>옷은 사진 2–4장으로 추가하세요. 앞면을 먼저, 그다음 뒷면과 프린트나 원단 클로즈업. 바닥에 펼친 사진, 옷걸이 사진, 마네킹 사진 모두 됩니다.<br><br><sub>RefVid에서 Kling 4로, SUMMIT 후디(AI로 만든 피사체)의 참고 사진 2장과 이 템플릿의 프롬프트로 만들었습니다.</sub></details>
+
+### 귀걸이 착용
+
+<p>
+<a href="https://refvid.com/ko/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="창가 빛 속 귀에 착용한 진주 드롭 골드 링 귀걸이"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 1:1 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 귀걸이<br><br>
+<b>참조 사진</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="참조 사진: 귀걸이 착용"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="참조 사진: 귀걸이 착용"><br><br>
+<a href="https://refvid.com/ko/earrings-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+머리를 귀 뒤로 넘긴 여성의 귀와 턱선 클로즈업, [1]을(를) 착용하고 있고 귀걸이는 이미지와 똑같아요. 여성이 천천히 창가로 고개를 돌리면 귀걸이가 부드럽게 흔들리며 따뜻한 햇살에 작게 반짝여요. 눈은 화면 밖, 얕은 피사계 심도, 잔잔하고 느린 푸시인, 우아하고 자연스러운 분위기.
+```
+
+<details><summary>잘 되는 사진</summary><br>고개가 돌아가는 동안 귓불에 착용한 귀걸이가 보이니, 한 쌍을 평평하게 놓고 앞면부터 찍은 사진에, 귀에 착용하거나 귀 옆에 들고 찍은 사진을 한 장 더해 주세요. 크기와 늘어지는 모양이 잘 전달돼요.<br><br><sub>IRIS 귀걸이(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
 
 ### 푸드 광고
 
@@ -172,6 +250,24 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 ```
 
 <details><summary>잘 되는 사진</summary><br>가방이 장면 내내 허리 높이에서 카메라 옆으로 흔들리니 앞면과 옆면이 모두 보여요. 금속 장식이 선명한 앞면, 옆면, 그리고 스트랩이나 손잡이가 다 나온 사진을 찍어 주세요.<br><br><sub>MARA(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
+
+### 햇살 드는 방의 홈 데코
+
+<p>
+<a href="https://refvid.com/ko/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="햇살 드는 거실의 크림색 소파 위, 자수를 놓은 세이지 그린 리넨 쿠션"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 16:9 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 작품<br><br>
+<b>참조 사진</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="참조 사진: 햇살 드는 방의 홈 데코"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="참조 사진: 햇살 드는 방의 홈 데코"><br><br>
+<a href="https://refvid.com/ko/home-decor-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+햇살 드는 차분한 거실: 카메라가 리넨 소파 팔걸이와 화분 속 올리브 나무를 천천히 미끄러지듯 지나, 창가 크림색 소파 위에 놓인 이미지와 똑같은 [1](으)로 다가가 그 앞에서 멈춰요. 모든 디테일이 선명하고, 부드러운 아침 빛과 나뭇잎 그림자가 그 위로 잔잔히 움직여요. 얕은 피사계 심도, 차분하고 자연스러운 분위기.
+```
+
+<details><summary>잘 되는 사진</summary><br>카메라가 방 안을 지나 작품 앞에서 멈추니, 패턴이나 나뭇결이 선명한 정면 사진을 넣고, 비스듬히 찍은 사진을 더해 주세요. 카메라가 다가가도 깊이, 가장자리, 크기가 유지돼요.<br><br><sub>SAGE 쿠션(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
 
 ### 아이스 음료
 
@@ -577,6 +673,24 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 ```
 
 <details><summary>잘 되는 사진</summary><br>빛이 먼저 윤곽을 그리고 카메라가 호를 그리며 돌아 정면에서 멈추니, 화면이나 로고가 보이는 똑바른 정면 사진과 모서리, 포트, 외장 마감이 보이는 비스듬한 사진을 넣으세요.<br><br><sub>PULSE(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
+
+### 마켓 속 토트백
+
+<p>
+<a href="https://refvid.com/ko/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="햇살 가득한 마켓에서 어깨에 멘, 검은 밀 프린트의 내추럴 캔버스 토트백"></a>
+<b>모델</b>&nbsp; Kling 4<br>
+<b>클립</b>&nbsp; 5 s · 9:16 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 내 토트백<br><br>
+<b>참조 사진</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="참조 사진: 마켓 속 토트백"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="참조 사진: 마켓 속 토트백"><br><br>
+<a href="https://refvid.com/ko/tote-bag-video"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+무지 흰 티셔츠에 연한 청바지를 입은 여성이 [1]을(를) 어깨에 메고 햇살 가득한 야외 마켓을 걸어요. 토트백과 프린트는 이미지와 똑같아요. 카메라가 허리 높이에서 나란히 따라가 [1]의 앞면이 중앙에 선명하게 담기고, 걸음마다 살짝 흔들려요. 얼굴은 화면 밖. 골든아워 조명, 얕은 피사계 심도, 라이프스타일 광고 스타일.
+```
+
+<details><summary>잘 되는 사진</summary><br>토트백이 앞면을 카메라로 향한 채 허리 옆에서 흔들리니, 프린트 전체가 선명한 평평한 정면 사진을 넣고, 어깨에 멘 사진을 한 장 더해 주세요. 손잡이 길이와 가방 크기가 잘 전달돼요.<br><br><sub>FIELD 토트백(AI로 만든 피사체)의 참조 사진 2장과 이 템플릿의 프롬프트를 사용해, Kling 4 모델의 RefVid로 제작했어요.</sub></details>
 
 ### 시계 매크로
 
