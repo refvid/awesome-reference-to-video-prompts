@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#inhalt)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#inhalt)
 
-71 getestete Prompts für KI-Videos, in denen **dieselbe Person, dasselbe Haustier oder dasselbe Produkt in jeder Einstellung** zu sehen ist. Jeder Eintrag zeigt den Prompt, die Referenzfotos, den fertigen Clip und die Einstellungen – jeder Clip wurde wirklich mit genau diesem Prompt erzeugt.
+77 getestete Prompts für KI-Videos, in denen **dieselbe Person, dasselbe Haustier oder dasselbe Produkt in jeder Einstellung** zu sehen ist. Jeder Eintrag zeigt den Prompt, die Referenzfotos, den fertigen Clip und die Einstellungen – jeder Clip wurde wirklich mit genau diesem Prompt erzeugt.
 
 Reference-to-Video heißt: Du gibst dem Modell ein paar Fotos deines Motivs, und es hält Gesicht, Fell oder Produkt im ganzen Clip gleich. Die Prompts funktionieren mit Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu und anderen Reference-to-Video-Modellen; `[1]`, `[2]` stehen für den ersten und zweiten Satz Referenzfotos.
 
@@ -18,11 +18,16 @@ GitHub zeigt nur Standbilder. Alle Clips laufen in der [Vorlagengalerie von RefV
 
 ## Inhalt
 
-<details><summary><b>Produkte</b> (26)</summary>
+<details><summary><b>Produkte</b> (32)</summary>
 
+- [Armband am Handgelenk](#armband-am-handgelenk)
+- [Kerze zu Hause](#kerze-zu-hause)
 - [Filmische Fahrt](#filmische-fahrt)
+- [Kleidung am Model](#kleidung-am-model)
+- [Ohrringe getragen](#ohrringe-getragen)
 - [Food-Werbespot](#food-werbespot)
 - [Handtasche in der Stadt](#handtasche-in-der-stadt)
+- [Wohndeko im Sonnenlicht](#wohndeko-im-sonnenlicht)
 - [Eisgekühlter Drink](#eisgekühlter-drink)
 - [Schmuck an der Hand](#schmuck-an-der-hand)
 - [Funkelnder Schmuck](#funkelnder-schmuck)
@@ -45,6 +50,7 @@ GitHub zeigt nur Standbilder. Alle Clips laufen in der [Vorlagengalerie von RefV
 - [Skincare-Textur](#skincare-textur)
 - [Sneaker-Werbung](#sneaker-werbung)
 - [Tech-Enthüllung](#tech-enthüllung)
+- [Tote Bag auf dem Markt](#tote-bag-auf-dem-markt)
 - [Uhr in Makro](#uhr-in-makro)
 
 </details>
@@ -117,6 +123,42 @@ GitHub zeigt nur Standbilder. Alle Clips laufen in der [Vorlagengalerie von RefV
 
 Produktwerbung und Präsentationen aus Fotos eines Produkts.
 
+### Armband am Handgelenk
+
+<p>
+<a href="https://refvid.com/de/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="ein goldenes Paperclip-Armband mit graviertem Plättchen an einem Handgelenk auf Leinen"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> dein Armband<br><br>
+<b>Referenzfotos</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="Referenzfoto: Armband am Handgelenk"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="Referenzfoto: Armband am Handgelenk"><br><br>
+<a href="https://refvid.com/de/bracelet-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Nahaufnahme: Das Handgelenk einer Frau mit zarter natürlicher Maniküre, das [1] trägt, das Armband genau wie auf den Bildern, ruht auf cremefarbenem Leinen und dreht sich langsam zur Kamera, das Armband rutscht sanft und fängt kleine Reflexe des warmen Fensterlichts ein. Geringe Schärfentiefe, sanfte langsame Kamerafahrt nach vorn, elegant und natürlich.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Das Armband sitzt an einem Handgelenk, das sich zur Kamera dreht, also füge es flach ausgelegt mit sichtbarem Verschluss hinzu, eine Nahaufnahme von Anhänger oder Gravur und ein Foto am Handgelenk, damit die Größe stimmt.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos des LINEA-Armbands (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
+### Kerze zu Hause
+
+<p>
+<a href="https://refvid.com/de/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="eine Kerze im bernsteinfarbenen Glas, die auf einem hölzernen Beistelltisch in einem gemütlichen Abendzimmer brennt"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> deine Kerze<br><br>
+<b>Referenzfotos</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="Referenzfoto: Kerze zu Hause"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="Referenzfoto: Kerze zu Hause"><br><br>
+<a href="https://refvid.com/de/candle-product-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Ein gemütliches Wohnzimmer am Abend: [1], genau wie auf den Bildern, steht brennend auf einem hölzernen Beistelltisch neben einem kleinen Bücherstapel, die Flamme flackert sanft. Die Kamera gleitet langsam darauf zu und kommt zur Ruhe, das Etikett scharf und der Kamera zugewandt. Warmes Lampenlicht, weiches Bokeh im Hintergrund, geringe Schärfentiefe, ruhig und natürlich.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Die Kamera endet nah am Etikett einer brennenden Kerze, also füge ein frontales Foto hinzu, auf dem jedes Wort des Etiketts scharf ist, dann eine Dreiviertelansicht von Glas oder Dose leicht von oben, damit Wachs und Docht ihre Form behalten.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos der WILLOW-Kerze (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
 ### Filmische Fahrt
 
 <p>
@@ -135,6 +177,42 @@ Einstellung 2: [1] fährt langsam nah an der Kamera auf derselben Straße vorbei
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Kamera fährt seitlich neben deinem Auto her und lässt es dann dicht vorbeiziehen, also zählt ein vollständiges Seitenprofil mit allen Rädern im Bild am meisten; ergänze eine Dreiviertelansicht von vorn, damit Kühlergrill, Scheinwerfer und Lackfarbe stimmen.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 4 Referenzfotos von VELA (einem KI-erzeugten Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
+### Kleidung am Model
+
+<p>
+<a href="https://refvid.com/de/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="ein Model in einem anthrazitfarbenen Hoodie mit großem Rückendruck, das sich in einem hellen Studio dreht"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> dein Kleidungsstück<br><br>
+<b>Referenzfotos</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="Referenzfoto: Kleidung am Model"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="Referenzfoto: Kleidung am Model"><br><br>
+<a href="https://refvid.com/de/clothing-on-model-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Ein Model trägt [1], das Kleidungsstück genau wie auf den Bildern, dazu eine schlichte neutrale Hose, steht in einem hellen, nahtlosen, gebrochen weißen Studio und dreht sich langsam auf der Stelle von vorne zur Seite, nach hinten und wieder zurück nach vorne, die Arme locker, sodass Ärmel, Saum und Druck sichtbar bleiben. Kamera auf Brusthöhe, Bildausschnitt vom Kopf bis zu den Knien, feststehend, weiches, gleichmäßiges Tageslicht, scharfe Stoffdetails.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Füge das Kleidungsstück aus 2–4 Fotos hinzu, zuerst die Vorderseite, dann die Rückseite und eine Nahaufnahme von Druck oder Stoff; Flatlays, Bügelfotos und Fotos an der Schneiderpuppe funktionieren alle.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos des SUMMIT-Hoodies (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
+### Ohrringe getragen
+
+<p>
+<a href="https://refvid.com/de/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="eine goldene Creole mit Perlenanhänger an einem Ohr im Fensterlicht"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> deine Ohrringe<br><br>
+<b>Referenzfotos</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="Referenzfoto: Ohrringe getragen"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="Referenzfoto: Ohrringe getragen"><br><br>
+<a href="https://refvid.com/de/earrings-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Nahaufnahme von Ohr und Kieferlinie einer Frau, das Haar hinters Ohr gestrichen, sie trägt [1], die Ohrringe genau wie auf den Bildern. Sie dreht den Kopf langsam zu einem Fenster, und der Ohrring schwingt sanft und fängt kleine Reflexe des warmen Tageslichts ein. Augen außerhalb des Bildes, geringe Schärfentiefe, sanfte langsame Kamerafahrt nach vorn, elegant und natürlich.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Der Ohrring hängt am Ohrläppchen, während sich der Kopf dreht, also füge das Paar flach liegend hinzu, die Vorderseite zuerst, dazu ein Foto eines getragenen oder ans Ohr gehaltenen Ohrrings, damit Größe und Fall stimmen.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos der IRIS-Ohrringe (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
 
 ### Food-Werbespot
 
@@ -172,6 +250,24 @@ Eine Frau im cremefarbenen Trenchcoat geht eine sonnige Stadtstraße entlang und
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Tasche schwingt die ganze Einstellung über auf Hüfthöhe neben der Kamera, also sind Vorder- und Seitenansicht zu sehen; fotografiere die Front mit scharfen Beschlägen, dazu die Seite und eine Aufnahme mit Riemen oder Henkel in voller Länge.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos von MARA (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
+### Wohndeko im Sonnenlicht
+
+<p>
+<a href="https://refvid.com/de/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="ein salbeigrünes besticktes Leinenkissen auf einem cremefarbenen Sofa in einem sonnigen Wohnzimmer"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> dein Stück<br><br>
+<b>Referenzfotos</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="Referenzfoto: Wohndeko im Sonnenlicht"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="Referenzfoto: Wohndeko im Sonnenlicht"><br><br>
+<a href="https://refvid.com/de/home-decor-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Ein ruhiges, sonniges Wohnzimmer: Die Kamera gleitet langsam an einer Sofalehne aus Leinen und einem Olivenbaum im Topf vorbei auf [1] zu, genau wie auf den Bildern, das auf einem cremefarbenen Sofa am Fenster liegt, und kommt darauf zur Ruhe, jedes Detail scharf, weiches Morgenlicht und sanfte Blätterschatten, die darüber ziehen. Geringe Schärfentiefe, ruhig und natürlich.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Die Kamera zieht durch den Raum und hält auf deinem Stück an, also füge ein Frontalfoto der Vorderseite hinzu, auf dem Muster oder Maserung scharf sind, dann eine Dreiviertelansicht, damit Tiefe, Kanten und Größe stimmen, wenn die Kamera ankommt.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos des SAGE-Kissens (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
 
 ### Eisgekühlter Drink
 
@@ -577,6 +673,24 @@ Einstellung 2: Nahaufnahme von [1], wie sie mitten im Schritt auf dem Pflaster a
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Erst zeichnet das Licht die Umrisse nach, dann fährt die Kamera im Bogen herum und endet frontal. Gib also ein exakt gerades Frontfoto mit sichtbarem Display oder Logo und eine Schrägansicht, die Kanten, Anschlüsse und Gehäuseoberfläche zeigt.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos von PULSE (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+
+### Tote Bag auf dem Markt
+
+<p>
+<a href="https://refvid.com/de/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="ein naturfarbener Canvas-Beutel mit schwarzem Weizendruck, über der Schulter durch einen sonnigen Markt getragen"></a>
+<b>Modell</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> dein Stoffbeutel<br><br>
+<b>Referenzfotos</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="Referenzfoto: Tote Bag auf dem Markt"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="Referenzfoto: Tote Bag auf dem Markt"><br><br>
+<a href="https://refvid.com/de/tote-bag-video"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Eine Frau in schlichtem weißem T-Shirt und heller Jeans geht durch einen sonnigen Markt unter freiem Himmel und trägt [1] über der Schulter, Beutel und Druck genau wie auf den Bildern. Die Kamera fährt auf Hüfthöhe nebenher, sodass die Vorderseite von [1] mittig und scharf bleibt und bei jedem Schritt sanft schwingt, ihr Gesicht außerhalb des Bildes. Licht der goldenen Stunde, geringe Schärfentiefe, Stil einer Lifestyle-Anzeige.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Der Beutel schwingt an der Hüfte, die Vorderseite zur Kamera, also füge ein flaches Frontalfoto hinzu, auf dem der ganze Druck scharf ist, dann eines über der Schulter, damit Henkellänge und Größe stimmen.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos des FIELD-Beutels (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
 
 ### Uhr in Makro
 

@@ -73,6 +73,64 @@
     ]
   },
   {
+    "slug": "bracelet-video",
+    "name": "Bracelet on the Wrist",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your bracelet",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Close-up: a woman’s wrist with a soft natural manicure, wearing [1], bracelet exactly as in the images, rests on cream linen and turns slowly toward the camera, the bracelet sliding gently and catching small glints of warm window light. Shallow depth of field, gentle slow push-in, elegant and natural."
+    ],
+    "prompt": "Close-up: a woman’s wrist with a soft natural manicure, wearing [1], bracelet exactly as in the images, rests on cream linen and turns slowly toward the camera, the bracelet sliding gently and catching small glints of warm window light. Shallow depth of field, gentle slow push-in, elegant and natural.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": true,
+    "photoTip": "The bracelet sits on a wrist that turns toward the camera, so add it laid out flat with the clasp showing, a close-up of the charm or engraving, and one photo of it on a wrist so its size looks right.",
+    "still": "a gold paperclip chain bracelet with an engraved disc on a wrist resting on linen",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the LINEA bracelet (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/bracelet-video",
+    "poster": "media/bracelet-video/poster.jpg",
+    "refs": [
+      "media/bracelet-video/ref-1.jpg",
+      "media/bracelet-video/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "candle-product-video",
+    "name": "Candle at Home",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your candle",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A cosy evening living room: [1], exactly as in the images, stands lit on a wooden side table beside a small stack of books, its flame flickering softly. The camera glides slowly toward it and settles with the label sharp and facing the camera. Warm lamp light, soft bokeh behind, shallow depth of field, calm and natural."
+    ],
+    "prompt": "A cosy evening living room: [1], exactly as in the images, stands lit on a wooden side table beside a small stack of books, its flame flickering softly. The camera glides slowly toward it and settles with the label sharp and facing the camera. Warm lamp light, soft bokeh behind, shallow depth of field, calm and natural.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "The camera ends close on the label of a lit candle, so add a straight-on photo with every word of the label sharp, then a three-quarter view of the jar or tin from slightly above so the wax and wick hold their shape.",
+    "still": "an amber glass jar candle burning on a wooden side table in a cosy evening room",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the WILLOW candle (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/candle-product-video",
+    "poster": "media/candle-product-video/poster.jpg",
+    "refs": [
+      "media/candle-product-video/ref-1.jpg",
+      "media/candle-product-video/ref-2.jpg"
+    ]
+  },
+  {
     "slug": "car-cinematic-drive",
     "name": "Cinematic Drive",
     "category": "product",
@@ -243,6 +301,35 @@
     ]
   },
   {
+    "slug": "clothing-on-model-video",
+    "name": "Clothing on a Model",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your garment",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A model wearing [1], garment exactly as in the images, with plain neutral trousers, stands in a bright seamless off-white studio and turns slowly on the spot from the front to the side, to the back and round to the front again, arms relaxed so the sleeves, hem and print stay visible. Camera at chest height frames head to knees, locked-off, soft even daylight, crisp fabric detail."
+    ],
+    "prompt": "A model wearing [1], garment exactly as in the images, with plain neutral trousers, stands in a bright seamless off-white studio and turns slowly on the spot from the front to the side, to the back and round to the front again, arms relaxed so the sleeves, hem and print stay visible. Camera at chest height frames head to knees, locked-off, soft even daylight, crisp fabric detail.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "Add the garment from 2–4 photos, front first, then the back and a close-up of the print or fabric; flat lays, hanger shots and mannequin photos all work.",
+    "still": "a model in a charcoal hoodie with a large back print turning in a bright studio",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the SUMMIT hoodie (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/clothing-on-model-video",
+    "poster": "media/clothing-on-model-video/poster.jpg",
+    "refs": [
+      "media/clothing-on-model-video/ref-1.jpg",
+      "media/clothing-on-model-video/ref-2.jpg"
+    ]
+  },
+  {
     "slug": "couple-beach-sunset",
     "name": "Beach Sunset",
     "category": "person",
@@ -385,6 +472,35 @@
       "media/dog-rap-video/ref-6.jpg",
       "media/dog-rap-video/ref-7.jpg",
       "media/dog-rap-video/ref-8.jpg"
+    ]
+  },
+  {
+    "slug": "earrings-video",
+    "name": "Earrings Worn",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your earrings",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "Close-up of a woman’s ear and jawline, her hair tucked behind her ear, wearing [1], earrings exactly as in the images. She turns her head slowly toward a window and the earring sways gently, catching small glints of warm daylight. Eyes out of frame, shallow depth of field, gentle slow push-in, elegant and natural."
+    ],
+    "prompt": "Close-up of a woman’s ear and jawline, her hair tucked behind her ear, wearing [1], earrings exactly as in the images. She turns her head slowly toward a window and the earring sways gently, catching small glints of warm daylight. Eyes out of frame, shallow depth of field, gentle slow push-in, elegant and natural.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "1:1",
+    "sound": true,
+    "photoTip": "The earring is shown in an earlobe as the head turns, so add the pair laid flat, front first, plus one photo of an earring worn or held at the ear so its size and the way it hangs come through.",
+    "still": "a gold hoop earring with a pearl drop worn on an ear in window light",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the IRIS earrings (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/earrings-video",
+    "poster": "media/earrings-video/poster.jpg",
+    "refs": [
+      "media/earrings-video/ref-1.jpg",
+      "media/earrings-video/ref-2.jpg"
     ]
   },
   {
@@ -703,6 +819,35 @@
     "refs": [
       "media/handbag-street-style/ref-1.jpg",
       "media/handbag-street-style/ref-2.jpg"
+    ]
+  },
+  {
+    "slug": "home-decor-video",
+    "name": "Home Decor in the Sun",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your piece",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A calm sunlit living room: the camera glides slowly past a linen sofa arm and a potted olive tree toward [1], exactly as in the images, resting on a cream sofa by the window, and settles on it, every detail sharp, soft morning light and gentle shadows of leaves moving across it. Shallow depth of field, calm and natural."
+    ],
+    "prompt": "A calm sunlit living room: the camera glides slowly past a linen sofa arm and a potted olive tree toward [1], exactly as in the images, resting on a cream sofa by the window, and settles on it, every detail sharp, soft morning light and gentle shadows of leaves moving across it. Shallow depth of field, calm and natural.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "16:9",
+    "sound": true,
+    "photoTip": "The camera drifts through the room and stops on your piece, so add a straight-on photo of the front with the pattern or grain sharp, then a three-quarter view so its depth, edges and size hold as the camera arrives.",
+    "still": "a sage green embroidered linen cushion on a cream sofa in a sunlit living room",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the SAGE cushion (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/home-decor-video",
+    "poster": "media/home-decor-video/poster.jpg",
+    "refs": [
+      "media/home-decor-video/ref-1.jpg",
+      "media/home-decor-video/ref-2.jpg"
     ]
   },
   {
@@ -2175,6 +2320,35 @@
       "media/thanksgiving-table/ref-2.jpg",
       "media/thanksgiving-table/ref-3.jpg",
       "media/thanksgiving-table/ref-4.jpg"
+    ]
+  },
+  {
+    "slug": "tote-bag-video",
+    "name": "Tote Bag at the Market",
+    "category": "product",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "your tote bag",
+        "kind": "product"
+      }
+    ],
+    "shots": [
+      "A woman in a plain white T-shirt and light jeans walks through a sunny outdoor market carrying [1] on her shoulder, tote and print exactly as in the images. The camera tracks alongside at hip height so the front of [1] stays centred and sharp, swinging gently with each step, her face out of frame. Golden-hour light, shallow depth of field, lifestyle-ad style."
+    ],
+    "prompt": "A woman in a plain white T-shirt and light jeans walks through a sunny outdoor market carrying [1] on her shoulder, tote and print exactly as in the images. The camera tracks alongside at hip height so the front of [1] stays centred and sharp, swinging gently with each step, her face out of frame. Golden-hour light, shallow depth of field, lifestyle-ad style.",
+    "model": "Kling 4",
+    "seconds": 5,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The tote swings at the hip with its front to the camera, so add a flat, straight-on photo with the whole print sharp, then one carried on a shoulder so the handle length and the bag’s size come through.",
+    "still": "a natural canvas tote with a black wheat print carried on a shoulder through a sunny market",
+    "caption": "Made with RefVid on Kling 4 from 2 reference photos of the FIELD tote (an AI-made subject), with this template's prompt.",
+    "url": "https://refvid.com/tote-bag-video",
+    "poster": "media/tote-bag-video/poster.jpg",
+    "refs": [
+      "media/tote-bag-video/ref-1.jpg",
+      "media/tote-bag-video/ref-2.jpg"
     ]
   },
   {

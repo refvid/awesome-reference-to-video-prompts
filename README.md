@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#contents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#contents)
 
-71 tested prompts for AI videos that keep **the same character, pet or product in every shot**. Each entry has the prompt, the reference photos it was made from, the finished clip and the settings, and every clip was really generated with that exact prompt.
+77 tested prompts for AI videos that keep **the same character, pet or product in every shot**. Each entry has the prompt, the reference photos it was made from, the finished clip and the settings, and every clip was really generated with that exact prompt.
 
 Reference-to-video means you give the model a few photos of your subject and it keeps that face, coat or product the same across the whole clip. The prompts here work with Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu and other reference-to-video models; `[1]`, `[2]` stand for the first and second set of reference photos.
 
@@ -18,11 +18,16 @@ GitHub shows stills only. Every clip plays on [RefVid's template gallery](https:
 
 ## Contents
 
-<details><summary><b>Products</b> (26)</summary>
+<details><summary><b>Products</b> (32)</summary>
 
+- [Bracelet on the Wrist](#bracelet-on-the-wrist)
+- [Candle at Home](#candle-at-home)
 - [Cinematic Drive](#cinematic-drive)
+- [Clothing on a Model](#clothing-on-a-model)
+- [Earrings Worn](#earrings-worn)
 - [Food Commercial](#food-commercial)
 - [Handbag Street](#handbag-street)
+- [Home Decor in the Sun](#home-decor-in-the-sun)
 - [Iced Drink](#iced-drink)
 - [Jewelry on Hand](#jewelry-on-hand)
 - [Jewelry Sparkle](#jewelry-sparkle)
@@ -45,6 +50,7 @@ GitHub shows stills only. Every clip plays on [RefVid's template gallery](https:
 - [Skincare Texture](#skincare-texture)
 - [Sneaker Ad](#sneaker-ad)
 - [Tech Reveal](#tech-reveal)
+- [Tote Bag at the Market](#tote-bag-at-the-market)
 - [Watch Macro](#watch-macro)
 
 </details>
@@ -117,6 +123,42 @@ GitHub shows stills only. Every clip plays on [RefVid's template gallery](https:
 
 Product ads and showcases from photos of one product.
 
+### Bracelet on the Wrist
+
+<p>
+<a href="https://refvid.com/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="a gold paperclip chain bracelet with an engraved disc on a wrist resting on linen"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your bracelet<br><br>
+<b>Reference photos</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="Reference photo: Bracelet on the Wrist"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="Reference photo: Bracelet on the Wrist"><br><br>
+<a href="https://refvid.com/bracelet-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Close-up: a woman’s wrist with a soft natural manicure, wearing [1], bracelet exactly as in the images, rests on cream linen and turns slowly toward the camera, the bracelet sliding gently and catching small glints of warm window light. Shallow depth of field, gentle slow push-in, elegant and natural.
+```
+
+<details><summary>Which photos work best</summary><br>The bracelet sits on a wrist that turns toward the camera, so add it laid out flat with the clasp showing, a close-up of the charm or engraving, and one photo of it on a wrist so its size looks right.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the LINEA bracelet (an AI-made subject), with this template's prompt.</sub></details>
+
+### Candle at Home
+
+<p>
+<a href="https://refvid.com/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="an amber glass jar candle burning on a wooden side table in a cosy evening room"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your candle<br><br>
+<b>Reference photos</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="Reference photo: Candle at Home"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="Reference photo: Candle at Home"><br><br>
+<a href="https://refvid.com/candle-product-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+A cosy evening living room: [1], exactly as in the images, stands lit on a wooden side table beside a small stack of books, its flame flickering softly. The camera glides slowly toward it and settles with the label sharp and facing the camera. Warm lamp light, soft bokeh behind, shallow depth of field, calm and natural.
+```
+
+<details><summary>Which photos work best</summary><br>The camera ends close on the label of a lit candle, so add a straight-on photo with every word of the label sharp, then a three-quarter view of the jar or tin from slightly above so the wax and wick hold their shape.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the WILLOW candle (an AI-made subject), with this template's prompt.</sub></details>
+
 ### Cinematic Drive
 
 <p>
@@ -135,6 +177,42 @@ Shot 2: [1] passes slowly close to the camera on the same road, the warm light r
 ```
 
 <details><summary>Which photos work best</summary><br>The camera tracks your car side-on and then lets it pass close by, so a full side profile with every wheel in frame matters most; add a front three-quarter view so the grille, lights and paint colour stay right.<br><br><sub>Made with RefVid on Kling 3.0 Omni from 4 reference photos of VELA (an AI-made subject), with this template's prompt.</sub></details>
+
+### Clothing on a Model
+
+<p>
+<a href="https://refvid.com/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="a model in a charcoal hoodie with a large back print turning in a bright studio"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your garment<br><br>
+<b>Reference photos</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="Reference photo: Clothing on a Model"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="Reference photo: Clothing on a Model"><br><br>
+<a href="https://refvid.com/clothing-on-model-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+A model wearing [1], garment exactly as in the images, with plain neutral trousers, stands in a bright seamless off-white studio and turns slowly on the spot from the front to the side, to the back and round to the front again, arms relaxed so the sleeves, hem and print stay visible. Camera at chest height frames head to knees, locked-off, soft even daylight, crisp fabric detail.
+```
+
+<details><summary>Which photos work best</summary><br>Add the garment from 2–4 photos, front first, then the back and a close-up of the print or fabric; flat lays, hanger shots and mannequin photos all work.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the SUMMIT hoodie (an AI-made subject), with this template's prompt.</sub></details>
+
+### Earrings Worn
+
+<p>
+<a href="https://refvid.com/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="a gold hoop earring with a pearl drop worn on an ear in window light"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your earrings<br><br>
+<b>Reference photos</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="Reference photo: Earrings Worn"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="Reference photo: Earrings Worn"><br><br>
+<a href="https://refvid.com/earrings-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Close-up of a woman’s ear and jawline, her hair tucked behind her ear, wearing [1], earrings exactly as in the images. She turns her head slowly toward a window and the earring sways gently, catching small glints of warm daylight. Eyes out of frame, shallow depth of field, gentle slow push-in, elegant and natural.
+```
+
+<details><summary>Which photos work best</summary><br>The earring is shown in an earlobe as the head turns, so add the pair laid flat, front first, plus one photo of an earring worn or held at the ear so its size and the way it hangs come through.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the IRIS earrings (an AI-made subject), with this template's prompt.</sub></details>
 
 ### Food Commercial
 
@@ -172,6 +250,24 @@ A woman in a cream trench coat walks down a sunlit city street carrying [1] on h
 ```
 
 <details><summary>Which photos work best</summary><br>The bag swings at hip height beside the camera for the whole shot, so both its front and side show; photograph the front with the hardware sharp, the side panel, and one with the strap or handle at full length.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of MARA (an AI-made subject), with this template's prompt.</sub></details>
+
+### Home Decor in the Sun
+
+<p>
+<a href="https://refvid.com/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="a sage green embroidered linen cushion on a cream sofa in a sunlit living room"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your piece<br><br>
+<b>Reference photos</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="Reference photo: Home Decor in the Sun"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="Reference photo: Home Decor in the Sun"><br><br>
+<a href="https://refvid.com/home-decor-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+A calm sunlit living room: the camera glides slowly past a linen sofa arm and a potted olive tree toward [1], exactly as in the images, resting on a cream sofa by the window, and settles on it, every detail sharp, soft morning light and gentle shadows of leaves moving across it. Shallow depth of field, calm and natural.
+```
+
+<details><summary>Which photos work best</summary><br>The camera drifts through the room and stops on your piece, so add a straight-on photo of the front with the pattern or grain sharp, then a three-quarter view so its depth, edges and size hold as the camera arrives.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the SAGE cushion (an AI-made subject), with this template's prompt.</sub></details>
 
 ### Iced Drink
 
@@ -577,6 +673,24 @@ Shot 2: Close-up of [1] landing mid-step on the pavement, a little dust lifting,
 ```
 
 <details><summary>Which photos work best</summary><br>Light first traces the outline, then the camera arcs round to end front-on, so give one dead-straight front photo with the screen or logo visible and one angled shot that shows the edges, ports and finish of the casing.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of PULSE (an AI-made subject), with this template's prompt.</sub></details>
+
+### Tote Bag at the Market
+
+<p>
+<a href="https://refvid.com/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="a natural canvas tote with a black wheat print carried on a shoulder through a sunny market"></a>
+<b>Model</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> your tote bag<br><br>
+<b>Reference photos</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="Reference photo: Tote Bag at the Market"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="Reference photo: Tote Bag at the Market"><br><br>
+<a href="https://refvid.com/tote-bag-video"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+A woman in a plain white T-shirt and light jeans walks through a sunny outdoor market carrying [1] on her shoulder, tote and print exactly as in the images. The camera tracks alongside at hip height so the front of [1] stays centred and sharp, swinging gently with each step, her face out of frame. Golden-hour light, shallow depth of field, lifestyle-ad style.
+```
+
+<details><summary>Which photos work best</summary><br>The tote swings at the hip with its front to the camera, so add a flat, straight-on photo with the whole print sharp, then one carried on a shoulder so the handle length and the bag’s size come through.<br><br><sub>Made with RefVid on Kling 4 from 2 reference photos of the FIELD tote (an AI-made subject), with this template's prompt.</sub></details>
 
 ### Watch Macro
 

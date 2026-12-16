@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#contenido)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#contenido)
 
-71 prompts probados para vídeos con IA que mantienen **el mismo personaje, mascota o producto en cada plano**. Cada entrada incluye el prompt, las fotos de referencia usadas, el clip final y los ajustes, y cada clip se generó de verdad con ese prompt exacto.
+77 prompts probados para vídeos con IA que mantienen **el mismo personaje, mascota o producto en cada plano**. Cada entrada incluye el prompt, las fotos de referencia usadas, el clip final y los ajustes, y cada clip se generó de verdad con ese prompt exacto.
 
 Reference-to-video significa que le das al modelo unas fotos de tu sujeto y mantiene esa cara, ese pelaje o ese producto igual en todo el clip. Estos prompts funcionan con Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu y otros modelos reference-to-video; `[1]`, `[2]` son el primer y el segundo grupo de fotos de referencia.
 
@@ -18,11 +18,16 @@ GitHub solo muestra imágenes fijas. Todos los clips se reproducen en la [galer�
 
 ## Contenido
 
-<details><summary><b>Productos</b> (26)</summary>
+<details><summary><b>Productos</b> (32)</summary>
 
+- [Pulsera en la muñeca](#pulsera-en-la-muñeca)
+- [Vela en casa](#vela-en-casa)
 - [Conducción de cine](#conducción-de-cine)
+- [Ropa en modelo](#ropa-en-modelo)
+- [Aretes puestos](#aretes-puestos)
 - [Anuncio de comida](#anuncio-de-comida)
 - [Bolso por la calle](#bolso-por-la-calle)
+- [Decoración al sol](#decoración-al-sol)
 - [Bebida helada](#bebida-helada)
 - [Joya en la mano](#joya-en-la-mano)
 - [Joya brillante](#joya-brillante)
@@ -45,6 +50,7 @@ GitHub solo muestra imágenes fijas. Todos los clips se reproducen en la [galer�
 - [Textura de skincare](#textura-de-skincare)
 - [Anuncio de zapatillas](#anuncio-de-zapatillas)
 - [Revelación tecnológica](#revelación-tecnológica)
+- [Tote bag en el mercado](#tote-bag-en-el-mercado)
 - [Reloj en macro](#reloj-en-macro)
 
 </details>
@@ -117,6 +123,42 @@ GitHub solo muestra imágenes fijas. Todos los clips se reproducen en la [galer�
 
 Anuncios y presentaciones a partir de fotos de un producto.
 
+### Pulsera en la muñeca
+
+<p>
+<a href="https://refvid.com/es/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="una pulsera dorada de cadena tipo clip con una medalla grabada, en una muñeca apoyada sobre lino"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tu pulsera<br><br>
+<b>Fotos de referencia</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="Foto de referencia: Pulsera en la muñeca"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="Foto de referencia: Pulsera en la muñeca"><br><br>
+<a href="https://refvid.com/es/bracelet-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Primer plano: la muñeca de una mujer con una manicura natural y suave, que lleva [1], la pulsera exactamente como en las imágenes, descansa sobre lino crema y gira despacio hacia la cámara, mientras la pulsera se desliza suavemente y atrapa pequeños destellos de la cálida luz de la ventana. Poca profundidad de campo, acercamiento lento y suave, elegante y natural.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>La pulsera va en una muñeca que gira hacia la cámara, así que añádela extendida en plano con el broche a la vista, un primer plano del dije o del grabado y una foto puesta en la muñeca para que el tamaño se vea bien.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de la pulsera LINEA (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Vela en casa
+
+<p>
+<a href="https://refvid.com/es/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="una vela en frasco de vidrio ámbar encendida sobre una mesa auxiliar de madera en una sala acogedora al anochecer"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tu vela<br><br>
+<b>Fotos de referencia</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="Foto de referencia: Vela en casa"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="Foto de referencia: Vela en casa"><br><br>
+<a href="https://refvid.com/es/candle-product-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Una sala acogedora al anochecer: [1], exactamente como en las imágenes, está encendida sobre una mesa auxiliar de madera junto a una pequeña pila de libros, con la llama titilando suavemente. La cámara se desliza despacio hacia ella y se detiene con la etiqueta nítida y de frente a la cámara. Luz cálida de lámpara, bokeh suave al fondo, poca profundidad de campo, tranquilo y natural.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>La cámara termina cerca de la etiqueta de una vela encendida, así que añade una foto de frente con cada palabra de la etiqueta nítida y luego una vista de tres cuartos del frasco o la lata, un poco desde arriba, para que la cera y la mecha conserven su forma.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de la vela WILLOW (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
 ### Conducción de cine
 
 <p>
@@ -135,6 +177,42 @@ Plano 2: [1] pasa despacio muy cerca de la cámara por la misma carretera, con l
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>La cámara sigue tu auto de lado y luego lo deja pasar muy cerca, así que lo que más importa es un perfil lateral completo con todas las ruedas en el encuadre; añade una vista frontal de tres cuartos para que la parrilla, los faros y el color de la pintura salgan bien.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 4 fotos de referencia de VELA (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Ropa en modelo
+
+<p>
+<a href="https://refvid.com/es/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="un modelo con una sudadera con capucha gris carbón con un gran estampado en la espalda, girando en un estudio luminoso"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tu prenda<br><br>
+<b>Fotos de referencia</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="Foto de referencia: Ropa en modelo"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="Foto de referencia: Ropa en modelo"><br><br>
+<a href="https://refvid.com/es/clothing-on-model-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Un modelo que lleva [1], la prenda exactamente como en las imágenes, con un pantalón neutro y sencillo, está de pie en un estudio blanco roto luminoso y sin costuras y gira despacio sobre sí mismo, del frente al lateral, a la espalda y de vuelta al frente, con los brazos relajados para que las mangas, el bajo y el estampado sigan a la vista. Cámara a la altura del pecho, encuadre de la cabeza a las rodillas, fija, luz de día suave y uniforme, detalle nítido de la tela.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>Añade la prenda con 2–4 fotos, primero el frente, luego la espalda y un primer plano del estampado o la tela; sirven fotos en plano, en percha o en maniquí.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de la sudadera SUMMIT (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Aretes puestos
+
+<p>
+<a href="https://refvid.com/es/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="una argolla dorada con una perla colgante puesta en una oreja con luz de ventana"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 1:1 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tus aretes<br><br>
+<b>Fotos de referencia</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="Foto de referencia: Aretes puestos"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="Foto de referencia: Aretes puestos"><br><br>
+<a href="https://refvid.com/es/earrings-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Primer plano de la oreja y la mandíbula de una mujer, con el pelo recogido detrás de la oreja, que lleva [1], los aretes exactamente como en las imágenes. Gira la cabeza despacio hacia una ventana y el arete se mece suavemente, atrapando pequeños destellos de la cálida luz del día. Ojos fuera de plano, poca profundidad de campo, acercamiento lento y suave, elegante y natural.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>El arete se ve en el lóbulo mientras la cabeza gira, así que añade el par en plano, primero de frente, y una foto de un arete puesto o sostenido junto a la oreja para que se note su tamaño y cómo cuelga.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de los aretes IRIS (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
 
 ### Anuncio de comida
 
@@ -172,6 +250,24 @@ Una mujer con una gabardina color crema camina por una calle soleada de la ciuda
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>El bolso se balancea a la altura de la cadera junto a la cámara durante toda la toma, así que se ven el frente y el lateral: fotografía el frente con los herrajes nítidos, el lateral y una vista con el asa o la correa entera.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de MARA (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Decoración al sol
+
+<p>
+<a href="https://refvid.com/es/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="un cojín de lino bordado verde salvia sobre un sofá crema en una sala soleada"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 16:9 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tu pieza<br><br>
+<b>Fotos de referencia</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="Foto de referencia: Decoración al sol"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="Foto de referencia: Decoración al sol"><br><br>
+<a href="https://refvid.com/es/home-decor-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Una sala tranquila y soleada: la cámara se desliza despacio junto al brazo de un sofá de lino y un olivo en maceta hacia [1], exactamente como en las imágenes, apoyado sobre un sofá crema junto a la ventana, y se detiene en él, con cada detalle nítido, suave luz de la mañana y sombras de hojas que se mueven sobre él. Poca profundidad de campo, tranquilo y natural.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>La cámara recorre la sala y se detiene en tu pieza, así que añade una foto de frente con el diseño o la veta nítidos y luego una vista de tres cuartos para que su volumen, sus bordes y su tamaño se mantengan cuando llega la cámara.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia del cojín SAGE (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
 
 ### Bebida helada
 
@@ -577,6 +673,24 @@ Plano 2: Primer plano de [1] apoyándose a mitad de paso sobre el pavimento, con
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>Primero la luz dibuja el contorno y luego la cámara traza un arco hasta quedar de frente, así que aporta una foto frontal bien recta con la pantalla o el logo visibles y otra en ángulo que muestre bordes, puertos y acabado de la carcasa.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de PULSE (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Tote bag en el mercado
+
+<p>
+<a href="https://refvid.com/es/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="una bolsa tote de lona natural con un estampado negro de trigo, colgada del hombro por un mercado soleado"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clip</b>&nbsp; 5 s · 9:16 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tu bolsa tote<br><br>
+<b>Fotos de referencia</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="Foto de referencia: Tote bag en el mercado"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="Foto de referencia: Tote bag en el mercado"><br><br>
+<a href="https://refvid.com/es/tote-bag-video"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Una mujer con una camiseta blanca lisa y jeans claros camina por un mercado soleado al aire libre llevando [1] al hombro, la bolsa y el estampado exactamente como en las imágenes. La cámara la acompaña de lado a la altura de la cadera para que el frente de [1] quede centrado y nítido, balanceándose suavemente a cada paso, con su cara fuera de plano. Luz de hora dorada, poca profundidad de campo, estilo de anuncio lifestyle.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>La bolsa se balancea a la altura de la cadera con el frente hacia la cámara, así que añade una foto plana de frente con todo el estampado nítido y luego una colgada del hombro para que se note el largo de las asas y el tamaño de la bolsa.<br><br><sub>Hecho con RefVid en Kling 4 a partir de 2 fotos de referencia de la bolsa tote FIELD (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
 
 ### Reloj en macro
 

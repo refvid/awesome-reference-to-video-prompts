@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#conteúdo)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#conteúdo)
 
-71 prompts testados para vídeos com IA que mantêm **o mesmo personagem, pet ou produto em cada cena**. Cada item traz o prompt, as fotos de referência usadas, o clipe pronto e as configurações, e cada clipe foi mesmo gerado com esse prompt exato.
+77 prompts testados para vídeos com IA que mantêm **o mesmo personagem, pet ou produto em cada cena**. Cada item traz o prompt, as fotos de referência usadas, o clipe pronto e as configurações, e cada clipe foi mesmo gerado com esse prompt exato.
 
 Reference-to-video quer dizer que você dá ao modelo algumas fotos do seu sujeito e ele mantém aquele rosto, pelagem ou produto igual no clipe inteiro. Estes prompts funcionam com Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu e outros modelos reference-to-video; `[1]`, `[2]` são o primeiro e o segundo conjunto de fotos de referência.
 
@@ -18,11 +18,16 @@ O GitHub mostra só imagens paradas. Todos os clipes rodam na [galeria de templa
 
 ## Conteúdo
 
-<details><summary><b>Produtos</b> (26)</summary>
+<details><summary><b>Produtos</b> (32)</summary>
 
+- [Pulseira no pulso](#pulseira-no-pulso)
+- [Vela em casa](#vela-em-casa)
 - [Direção cinematográfica](#direção-cinematográfica)
+- [Roupa no modelo](#roupa-no-modelo)
+- [Brincos na orelha](#brincos-na-orelha)
 - [Comercial de comida](#comercial-de-comida)
 - [Bolsa na rua](#bolsa-na-rua)
+- [Decoração ao sol](#decoração-ao-sol)
 - [Bebida gelada](#bebida-gelada)
 - [Joia na mão](#joia-na-mão)
 - [Joia brilhante](#joia-brilhante)
@@ -45,6 +50,7 @@ O GitHub mostra só imagens paradas. Todos os clipes rodam na [galeria de templa
 - [Textura de skincare](#textura-de-skincare)
 - [Anúncio de tênis](#anúncio-de-tênis)
 - [Revelação tech](#revelação-tech)
+- [Ecobag na feira](#ecobag-na-feira)
 - [Relógio em macro](#relógio-em-macro)
 
 </details>
@@ -117,6 +123,42 @@ O GitHub mostra só imagens paradas. Todos os clipes rodam na [galeria de templa
 
 Anúncios e vitrines a partir de fotos de um produto.
 
+### Pulseira no pulso
+
+<p>
+<a href="https://refvid.com/pt/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="uma pulseira dourada de corrente clipe com um disco gravado num pulso apoiado em linho"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 1:1 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> sua pulseira<br><br>
+<b>Fotos de referência</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="Foto de referência: Pulseira no pulso"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="Foto de referência: Pulseira no pulso"><br><br>
+<a href="https://refvid.com/pt/bracelet-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Close-up: o pulso de uma mulher, com manicure natural e suave, usando [1], pulseira exatamente como nas imagens, repousa sobre linho creme e gira devagar em direção à câmera, enquanto a pulseira desliza suavemente e capta pequenos brilhos na luz quente da janela. Profundidade de campo rasa, aproximação lenta e suave, elegante e natural.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>A pulseira fica num pulso que gira em direção à câmera, então adicione uma foto dela esticada com o fecho à mostra, um close do berloque ou da gravação e uma foto dela no pulso para o tamanho ficar certo.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência da pulseira LINEA (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
+
+### Vela em casa
+
+<p>
+<a href="https://refvid.com/pt/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="uma vela em pote de vidro âmbar acesa numa mesinha de madeira em uma sala aconchegante à noite"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 16:9 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> sua vela<br><br>
+<b>Fotos de referência</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="Foto de referência: Vela em casa"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="Foto de referência: Vela em casa"><br><br>
+<a href="https://refvid.com/pt/candle-product-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Uma sala de estar aconchegante à noite: [1], exatamente como nas imagens, está acesa numa mesinha de madeira ao lado de uma pequena pilha de livros, com a chama tremulando suavemente. A câmera desliza devagar até ela e para com o rótulo nítido e virado para a câmera. Luz quente de abajur, bokeh suave ao fundo, profundidade de campo rasa, calmo e natural.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>A câmera termina perto do rótulo da vela acesa, então inclua uma foto de frente com todas as palavras do rótulo nítidas e uma vista de três quartos do pote ou da lata, um pouco de cima, para a cera e o pavio manterem a forma.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência da vela WILLOW (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
+
 ### Direção cinematográfica
 
 <p>
@@ -135,6 +177,42 @@ Cena 2: [1] passa devagar bem perto da câmera na mesma estrada, com a luz quent
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>A câmera acompanha seu carro de lado e depois o deixa passar bem perto, então o que mais importa é um perfil lateral completo com todas as rodas no quadro; adicione uma vista dianteira em três quartos para a grade, os faróis e a cor da pintura saírem certos.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência de VELA (um elemento criado por IA), usando o prompt deste modelo.</sub></details>
+
+### Roupa no modelo
+
+<p>
+<a href="https://refvid.com/pt/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="um modelo de moletom com capuz cinza-chumbo com uma grande estampa nas costas, girando em um estúdio claro"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 9:16 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> sua peça<br><br>
+<b>Fotos de referência</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="Foto de referência: Roupa no modelo"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="Foto de referência: Roupa no modelo"><br><br>
+<a href="https://refvid.com/pt/clothing-on-model-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Um modelo vestindo [1], a peça exatamente como nas imagens, com uma calça neutra e simples, está em um estúdio off-white claro e sem emendas e gira devagar no lugar, da frente para a lateral, para as costas e de volta à frente, braços relaxados para que mangas, barra e estampa continuem visíveis. Câmera na altura do peito enquadra da cabeça aos joelhos, fixa, luz do dia suave e uniforme, detalhes nítidos do tecido.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>Adicione a peça com 2–4 fotos, a frente primeiro, depois as costas e um close da estampa ou do tecido; fotos de peça estendida, no cabide ou no manequim funcionam.<br><br><sub>Feito com a RefVid no Kling 4 a partir de 2 fotos de referência do moletom SUMMIT (um objeto criado por IA), com o prompt deste template.</sub></details>
+
+### Brincos na orelha
+
+<p>
+<a href="https://refvid.com/pt/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="um brinco de argola dourada com pérola pendente usado na orelha, na luz da janela"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 1:1 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> seus brincos<br><br>
+<b>Fotos de referência</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="Foto de referência: Brincos na orelha"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="Foto de referência: Brincos na orelha"><br><br>
+<a href="https://refvid.com/pt/earrings-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Close da orelha e do maxilar de uma mulher, com o cabelo preso atrás da orelha, usando [1], brincos exatamente como nas imagens. Ela vira a cabeça devagar em direção a uma janela e o brinco balança suavemente, captando pequenos brilhos da luz quente do dia. Olhos fora do quadro, profundidade de campo rasa, aproximação lenta e suave, elegante e natural.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>O brinco aparece no lóbulo enquanto a cabeça gira, então adicione o par deitado, de frente primeiro, mais uma foto de um brinco usado ou segurado junto à orelha, para o tamanho e o caimento aparecerem.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência dos brincos IRIS (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
 
 ### Comercial de comida
 
@@ -172,6 +250,24 @@ Uma mulher de trench coat creme caminha por uma rua ensolarada da cidade carrega
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>A bolsa balança na altura do quadril ao lado da câmera durante toda a cena, então aparecem a frente e a lateral: fotografe a frente com as ferragens nítidas, a lateral e uma vista com a alça inteira.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência de MARA (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
+
+### Decoração ao sol
+
+<p>
+<a href="https://refvid.com/pt/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="uma almofada de linho verde-sálvia bordada num sofá creme em uma sala ensolarada"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 16:9 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> sua peça<br><br>
+<b>Fotos de referência</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="Foto de referência: Decoração ao sol"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="Foto de referência: Decoração ao sol"><br><br>
+<a href="https://refvid.com/pt/home-decor-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Uma sala de estar tranquila e ensolarada: a câmera desliza devagar pelo braço de um sofá de linho e por uma oliveira em vaso em direção a [1], exatamente como nas imagens, apoiada num sofá creme junto à janela, e para nela, com cada detalhe nítido, a luz suave da manhã e sombras de folhas passando de leve sobre ela. Profundidade de campo rasa, calmo e natural.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>A câmera percorre a sala e para na sua peça, então adicione uma foto de frente com a estampa ou os veios nítidos e uma vista de três quartos, para a profundidade, as bordas e o tamanho se manterem quando a câmera chega.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência da almofada SAGE (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
 
 ### Bebida gelada
 
@@ -577,6 +673,24 @@ Cena 2: Close de [1] tocando o chão no meio da passada, um pouco de poeira leva
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Primeiro a luz contorna o aparelho, depois a câmera faz um arco e termina de frente, então mande uma foto frontal bem reta com a tela ou o logo visível e outra em ângulo que mostre as bordas, as entradas e o acabamento da carcaça.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência de PULSE (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
+
+### Ecobag na feira
+
+<p>
+<a href="https://refvid.com/pt/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="uma ecobag de lona crua com estampa preta de trigo no ombro, numa feira ensolarada"></a>
+<b>Modelo</b>&nbsp; Kling 4<br>
+<b>Clipe</b>&nbsp; 5 s · 9:16 · com som<br>
+<b>Sujeitos</b>&nbsp; <code>[1]</code> sua ecobag<br><br>
+<b>Fotos de referência</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="Foto de referência: Ecobag na feira"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="Foto de referência: Ecobag na feira"><br><br>
+<a href="https://refvid.com/pt/tote-bag-video"><b>▶ Assistir ao clipe e fazer com as suas fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Uma mulher de camiseta branca lisa e jeans claro passeia por uma feira ao ar livre ensolarada levando [1] no ombro, bolsa e estampa exatamente como nas imagens. A câmera acompanha ao lado na altura do quadril, para que a frente de [1] fique centralizada e nítida, balançando suavemente a cada passo, com o rosto dela fora do quadro. Luz de golden hour, profundidade de campo rasa, estilo de anúncio lifestyle.
+```
+
+<details><summary>Quais fotos funcionam melhor</summary><br>A ecobag balança junto ao quadril com a frente para a câmera, então adicione uma foto de frente, deitada, com a estampa inteira nítida, e outra dela no ombro, para o comprimento da alça e o tamanho da bolsa aparecerem.<br><br><sub>Feito com o RefVid no Kling 4 a partir de 2 fotos de referência da ecobag FIELD (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
 
 ### Relógio em macro
 

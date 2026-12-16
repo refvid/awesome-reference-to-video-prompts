@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-71-blue)](#目次)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#目次)
 
-**同じ人物・ペット・商品をすべてのカットで保つ** AI 動画のための、検証済みプロンプト 71 本。各項目にプロンプト、使った参照写真、完成クリップ、設定を載せています。どのクリップも、そのプロンプトそのままで実際に生成したものです。
+**同じ人物・ペット・商品をすべてのカットで保つ** AI 動画のための、検証済みプロンプト 77 本。各項目にプロンプト、使った参照写真、完成クリップ、設定を載せています。どのクリップも、そのプロンプトそのままで実際に生成したものです。
 
 Reference-to-video とは、被写体の写真を数枚モデルに渡すと、その顔・毛並み・商品をクリップ全体で同じに保つ方式です。ここのプロンプトは Kling 4、Kling 3.0 Omni、Seedance、Wan、Vidu などの reference-to-video モデルで使えます。`[1]`、`[2]` は 1 組目・2 組目の参照写真を指します。
 
@@ -18,11 +18,16 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 
 ## 目次
 
-<details><summary><b>商品</b> (26)</summary>
+<details><summary><b>商品</b> (32)</summary>
 
+- [手首のブレスレット](#手首のブレスレット)
+- [自宅で灯るキャンドル](#自宅で灯るキャンドル)
 - [シネマティック走行](#シネマティック走行)
+- [モデル着用の服](#モデル着用の服)
+- [身につけたピアス](#身につけたピアス)
 - [フードCM](#フードcm)
 - [街歩きバッグ](#街歩きバッグ)
+- [日の差す部屋のインテリア](#日の差す部屋のインテリア)
 - [アイスドリンク](#アイスドリンク)
 - [手元のジュエリー](#手元のジュエリー)
 - [ジュエリーの輝き](#ジュエリーの輝き)
@@ -45,6 +50,7 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 - [スキンケアの質感](#スキンケアの質感)
 - [スニーカー広告](#スニーカー広告)
 - [ガジェット発表](#ガジェット発表)
+- [マーケットのトートバッグ](#マーケットのトートバッグ)
 - [腕時計マクロ](#腕時計マクロ)
 
 </details>
@@ -117,6 +123,42 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 
 1 つの商品の写真から作る広告・紹介動画。
 
+### 手首のブレスレット
+
+<p>
+<a href="https://refvid.com/ja/bracelet-video"><img src="media/bracelet-video/poster.jpg" height="240" align="left" alt="リネンに置いた手首につけた、刻印入りディスク付きのゴールドのペーパークリップチェーンブレスレット"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 1:1 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> ご自身のブレスレット<br><br>
+<b>参照写真</b><br><img src="media/bracelet-video/ref-1.jpg" height="56" alt="参照写真: 手首のブレスレット"> <img src="media/bracelet-video/ref-2.jpg" height="56" alt="参照写真: 手首のブレスレット"><br><br>
+<a href="https://refvid.com/ja/bracelet-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+クローズアップ：柔らかなナチュラルネイルの女性の手首が[1]をつけて（ブレスレットは画像のとおり）クリーム色のリネンの上に置かれ、ゆっくりとカメラの方へ向きを変えます。ブレスレットがやさしく滑り、温かな窓の光を受けて小さくきらめきます。浅い被写界深度、穏やかでゆっくりとしたプッシュイン、上品で自然な雰囲気。
+```
+
+<details><summary>うまくいく写真</summary><br>ブレスレットはカメラの方へ向きを変える手首につけて映るので、留め具が見えるように平置きにした写真、チャームや刻印のクローズアップ、そしてサイズ感が正しく出るように手首につけた写真を1枚加えてください。<br><br><sub>RefVidでKling 4を使い、LINEAブレスレット（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
+
+### 自宅で灯るキャンドル
+
+<p>
+<a href="https://refvid.com/ja/candle-product-video"><img src="media/candle-product-video/poster.jpg" height="240" align="left" alt="くつろいだ夜の部屋で木のサイドテーブルに灯る、アンバーガラスのジャーキャンドル"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 16:9 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> ご自身のキャンドル<br><br>
+<b>参照写真</b><br><img src="media/candle-product-video/ref-1.jpg" height="56" alt="参照写真: 自宅で灯るキャンドル"> <img src="media/candle-product-video/ref-2.jpg" height="56" alt="参照写真: 自宅で灯るキャンドル"><br><br>
+<a href="https://refvid.com/ja/candle-product-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+くつろいだ夜のリビング：画像のとおりの[1]が、小さく積んだ本の横、木のサイドテーブルの上で灯り、炎が柔らかく揺れています。カメラはゆっくりと近づき、ラベルが鮮明にカメラの正面を向いたところで止まります。温かなランプの光、背景は柔らかなボケ、浅い被写界深度、穏やかで自然な雰囲気。
+```
+
+<details><summary>うまくいく写真</summary><br>カメラは火の灯ったキャンドルのラベルに寄って終わるので、ラベルの文字がすべて鮮明な正面の写真を入れ、さらにジャーや缶を少し上から斜めに撮った写真を加えてください。ワックスと芯の形が保たれます。<br><br><sub>RefVidでKling 4を使い、WILLOWキャンドル（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
+
 ### シネマティック走行
 
 <p>
@@ -135,6 +177,42 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 ```
 
 <details><summary>うまくいく写真</summary><br>カメラは車を真横から追い、そのあと間近を通り過ぎさせるので、タイヤがすべて入った真横の写真がいちばん大切です。グリル、ライト、塗装の色が正しく出るよう、前方斜めからの写真も加えてください。<br><br><sub>RefVidで作成。Kling 3.0 Omniを使用し、AIで作られた被写体VELAの参照写真4枚と、このテンプレートのプロンプトから生成。</sub></details>
+
+### モデル着用の服
+
+<p>
+<a href="https://refvid.com/ja/clothing-on-model-video"><img src="media/clothing-on-model-video/poster.jpg" height="240" align="left" alt="背中に大きなプリントのあるチャコールのパーカーを着て明るいスタジオで回るモデル"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 9:16 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> あなたの服<br><br>
+<b>参照写真</b><br><img src="media/clothing-on-model-video/ref-1.jpg" height="56" alt="参照写真: モデル着用の服"> <img src="media/clothing-on-model-video/ref-2.jpg" height="56" alt="参照写真: モデル着用の服"><br><br>
+<a href="https://refvid.com/ja/clothing-on-model-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+[1]を着たモデル（服は画像のとおり）、無地のニュートラルなパンツ姿で、明るい継ぎ目のないオフホワイトのスタジオに立ち、正面から横、背中へ、そして再び正面へとその場でゆっくり回る。腕は自然に下ろし、袖、裾、プリントが見えたまま。カメラは胸の高さで頭から膝までを収め、固定。やわらかく均一な昼光、生地のディテールはくっきり。
+```
+
+<details><summary>うまくいく写真</summary><br>服は2〜4枚の写真で追加します。まず正面、次に背中、プリントや生地のアップ。平置き、ハンガー、マネキンの写真どれでも使えます。<br><br><sub>RefVidでKling 4を使い、SUMMITパーカー（AIで作った被写体）の参考写真2枚から、このテンプレートのプロンプトで作成。</sub></details>
+
+### 身につけたピアス
+
+<p>
+<a href="https://refvid.com/ja/earrings-video"><img src="media/earrings-video/poster.jpg" height="240" align="left" alt="窓の光の中、耳につけたパールドロップ付きのゴールドフープピアス"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 1:1 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> ご自身のピアス<br><br>
+<b>参照写真</b><br><img src="media/earrings-video/ref-1.jpg" height="56" alt="参照写真: 身につけたピアス"> <img src="media/earrings-video/ref-2.jpg" height="56" alt="参照写真: 身につけたピアス"><br><br>
+<a href="https://refvid.com/ja/earrings-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+髪を耳にかけた女性の耳元とあごのラインのクローズアップ。[1]を身につけており、ピアスは画像のとおりです。女性がゆっくりと窓のほうへ顔を向けると、ピアスがやさしく揺れ、温かな日差しを受けて小さくきらめきます。目は画面の外、浅い被写界深度、穏やかでゆっくりとしたプッシュイン、上品で自然な雰囲気。
+```
+
+<details><summary>うまくいく写真</summary><br>顔の向きが変わる中で耳たぶにつけたピアスが映るので、ペアを平置きにして正面から撮った写真を最初に入れ、さらに耳につけたピアスか耳元に持ったピアスの写真を1枚加えてください。サイズ感と下がり方が伝わります。<br><br><sub>RefVidでKling 4を使い、IRISのピアス（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
 
 ### フードCM
 
@@ -172,6 +250,24 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 ```
 
 <details><summary>うまくいく写真</summary><br>バッグは全編を通して腰の高さでカメラの横を揺れるので、正面も側面も映ります。金具がくっきり写った正面、側面、そしてストラップや持ち手が全部入った写真を撮ってください。<br><br><sub>RefVidでKling 4を使い、MARA（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
+
+### 日の差す部屋のインテリア
+
+<p>
+<a href="https://refvid.com/ja/home-decor-video"><img src="media/home-decor-video/poster.jpg" height="240" align="left" alt="日の差すリビングのクリーム色のソファに置いた、刺繍入りのセージグリーンのリネンクッション"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 16:9 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> ご自身の作品<br><br>
+<b>参照写真</b><br><img src="media/home-decor-video/ref-1.jpg" height="56" alt="参照写真: 日の差す部屋のインテリア"> <img src="media/home-decor-video/ref-2.jpg" height="56" alt="参照写真: 日の差す部屋のインテリア"><br><br>
+<a href="https://refvid.com/ja/home-decor-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+穏やかで日の差すリビング：カメラがリネンのソファの肘掛けと鉢植えのオリーブの木をゆっくり通り過ぎ、窓辺のクリーム色のソファに置かれた画像のとおりの[1]へ向かい、その前で止まります。細部まで鮮明で、柔らかな朝の光と葉の影がその上をやさしく動きます。浅い被写界深度、穏やかで自然な雰囲気。
+```
+
+<details><summary>うまくいく写真</summary><br>カメラは部屋の中を進んで作品の前で止まるので、柄や木目が鮮明な正面の写真を入れ、さらに斜めから撮った写真を加えてください。カメラが近づいても奥行き、輪郭、サイズが保たれます。<br><br><sub>RefVidでKling 4を使い、SAGEクッション（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
 
 ### アイスドリンク
 
@@ -577,6 +673,24 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 ```
 
 <details><summary>うまくいく写真</summary><br>まず光が輪郭をなぞり、カメラが弧を描いて正面で止まるので、画面やロゴが見える真正面の写真と、縁や端子、筐体の仕上げがわかる斜めの写真を1枚ずつ用意しましょう。<br><br><sub>RefVidでKling 4を使い、PULSE（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
+
+### マーケットのトートバッグ
+
+<p>
+<a href="https://refvid.com/ja/tote-bag-video"><img src="media/tote-bag-video/poster.jpg" height="240" align="left" alt="晴れたマーケットで肩にかけた、黒い麦のプリント入りナチュラルキャンバストート"></a>
+<b>モデル</b>&nbsp; Kling 4<br>
+<b>クリップ</b>&nbsp; 5 s · 9:16 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> ご自身のトートバッグ<br><br>
+<b>参照写真</b><br><img src="media/tote-bag-video/ref-1.jpg" height="56" alt="参照写真: マーケットのトートバッグ"> <img src="media/tote-bag-video/ref-2.jpg" height="56" alt="参照写真: マーケットのトートバッグ"><br><br>
+<a href="https://refvid.com/ja/tote-bag-video"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+無地の白いTシャツに明るい色のジーンズの女性が、[1]を肩にかけて晴れた屋外マーケットを歩きます。トートとプリントは画像のとおりです。カメラは腰の高さで横に並んで追いかけ、[1]の前面が中央に鮮明に収まったまま、一歩ごとにやさしく揺れます。顔は画面の外。ゴールデンアワーの光、浅い被写界深度、ライフスタイル広告のスタイル。
+```
+
+<details><summary>うまくいく写真</summary><br>トートは前面をカメラに向けて腰の横で揺れるので、プリント全体が鮮明な正面からの平置き写真を入れ、さらに肩にかけた写真を1枚加えてください。持ち手の長さとバッグのサイズが伝わります。<br><br><sub>RefVidでKling 4を使い、FIELDトート（AIで作成した被写体）の参照写真2枚と、このテンプレートのプロンプトから作成しました。</sub></details>
 
 ### 腕時計マクロ
 
