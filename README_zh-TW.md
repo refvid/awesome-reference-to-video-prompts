@@ -1369,7 +1369,7 @@ GitHub 上只能看到靜態圖。所有影片都能在 [RefVid 模板庫](https
 ### 寵物新聞主播
 
 <p>
-<a href="https://refvid.com/zh-tw/pet-news-anchor"><img src="media/pet-news-anchor/poster.jpg" height="240" align="left" alt="一隻系紅領帶的柯基坐在新聞臺後，背後是夜晚的城市天際線"></a>
+<a href="https://refvid.com/zh-tw/pet-news-anchor"><img src="media/pet-news-anchor/poster.jpg" height="240" align="left" alt="一隻繫紅領帶的柯基坐在新聞臺後，背後是夜晚的城市天際線"></a>
 <b>模型</b>&nbsp; Kling 3.0 Omni<br>
 <b>影片</b>&nbsp; 5 s · 16:9 · 有聲<br>
 <b>主體</b>&nbsp; <code>[1]</code> 你的寵物<br><br>
