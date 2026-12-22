@@ -375,7 +375,7 @@ Macro: la barra de [1] se desliza sobre una superficie lisa color crema y deja u
 [1], con el aspecto y las proporciones de las fotos de referencia, está solo en el centro del encuadre sobre un fondo de estudio liso sin costuras, bajo una luz de estudio suave y uniforme, con todo el producto enfocado con nitidez.
 ```
 
-<details><summary>Qué fotos funcionan mejor</summary><br>Al girar, cada lado mira una vez a la cámara, así que fotografía el producto a la misma altura de frente, por los dos lados y por detrás, sobre un fondo liso; los compradores casi nunca ven la parte trasera, así que inclúyela si lleva etiqueta o algún detalle.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 3 fotos de referencia de AERO 1 (un sujeto generado con IA), con el prompt de esta plantilla.</sub></details>
+<details><summary>Qué fotos funcionan mejor</summary><br>Fotografía un solo producto, no un par ni un set, por sus 4 lados: de frente, por los dos lados y por detrás, a la misma altura y con la misma luz sobre un fondo liso, para que cada lado se vea mientras gira.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 3 fotos de referencia de AERO 1 (un sujeto generado con IA), con el prompt de esta plantilla.</sub></details>
 
 ### Valla publicitaria 3D
 

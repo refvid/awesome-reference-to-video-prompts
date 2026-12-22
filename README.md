@@ -375,7 +375,7 @@ Macro: the bullet of [1] glides across a smooth cream surface and leaves a singl
 [1], matching the reference appearance and proportions, stands alone in the centre of the frame on a plain seamless studio background, under soft even studio light, with the entire product in sharp focus.
 ```
 
-<details><summary>Which photos work best</summary><br>Every side faces the camera once as it turns, so photograph the product at the same height from the front, both sides and the back, on a plain background; shoppers rarely see the back, so include it if it carries a label or detail.<br><br><sub>Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.</sub></details>
+<details><summary>Which photos work best</summary><br>Photograph one single product, not a pair or a set, from all 4 sides: the front, both sides and the back, at the same height and in the same light on a plain background, so every side is shown as it turns.<br><br><sub>Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.</sub></details>
 
 ### 3D Billboard
 
