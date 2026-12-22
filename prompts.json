@@ -1671,9 +1671,9 @@
       }
     ],
     "shots": [
-      "[1], matching the reference appearance and proportions, is on a circular white studio turntable against a light grey seamless background, under soft even studio light, with the entire product in sharp focus."
+      "[1], matching the reference appearance and proportions, stands alone in the centre of the frame on a plain seamless studio background, under soft even studio light, with the entire product in sharp focus."
     ],
-    "prompt": "[1], matching the reference appearance and proportions, is on a circular white studio turntable against a light grey seamless background, under soft even studio light, with the entire product in sharp focus.",
+    "prompt": "[1], matching the reference appearance and proportions, stands alone in the centre of the frame on a plain seamless studio background, under soft even studio light, with the entire product in sharp focus.",
     "model": "Kling 3.0 Omni",
     "seconds": 5,
     "ratio": "1:1",

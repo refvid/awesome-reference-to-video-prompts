@@ -372,7 +372,7 @@ Makro: Die Mine von [1] gleitet über eine glatte cremefarbene Fläche und hinte
 <br clear="left">
 
 ```text
-[1], in Aussehen und Proportionen wie auf den Referenzbildern, auf einem runden weißen Studio-Drehteller, hellgrauer nahtloser Hintergrund, weiches gleichmäßiges Studiolicht, das ganze Produkt scharf im Fokus.
+[1], in Aussehen und Proportionen wie auf den Referenzbildern, steht allein in der Bildmitte vor einem schlichten nahtlosen Studiohintergrund, weiches gleichmäßiges Studiolicht, das ganze Produkt scharf im Fokus.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Beim Drehen zeigt jede Seite einmal zur Kamera, also fotografiere das Produkt auf gleicher Höhe von vorn, von beiden Seiten und von hinten vor schlichtem Hintergrund; die Rückseite sehen Käufer sonst selten, also nimm sie mit, wenn sie ein Etikett oder Detail trägt.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 3 Referenzfotos von AERO 1 (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>

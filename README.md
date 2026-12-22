@@ -372,7 +372,7 @@ Macro: the bullet of [1] glides across a smooth cream surface and leaves a singl
 <br clear="left">
 
 ```text
-[1], matching the reference appearance and proportions, is on a circular white studio turntable against a light grey seamless background, under soft even studio light, with the entire product in sharp focus.
+[1], matching the reference appearance and proportions, stands alone in the centre of the frame on a plain seamless studio background, under soft even studio light, with the entire product in sharp focus.
 ```
 
 <details><summary>Which photos work best</summary><br>Every side faces the camera once as it turns, so photograph the product at the same height from the front, both sides and the back, on a plain background; shoppers rarely see the back, so include it if it carries a label or detail.<br><br><sub>Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.</sub></details>
