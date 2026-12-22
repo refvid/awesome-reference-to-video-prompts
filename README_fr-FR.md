@@ -372,7 +372,7 @@ Macro : la mine de [1] glisse sur une surface crème lisse et laisse un seul swa
 <br clear="left">
 
 ```text
-[1], fidèle à l'apparence et aux proportions des photos de référence, est posé sur un plateau tournant de studio blanc et rond, fond gris clair sans couture, sous une lumière de studio douce et uniforme, le produit entier parfaitement net.
+[1], fidèle à l'apparence et aux proportions des photos de référence, se tient seul au centre de l'image sur un fond de studio uni sans couture, sous une lumière de studio douce et uniforme, le produit entier parfaitement net.
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>Chaque face passe une fois devant l’objectif pendant la rotation : photographiez le produit à la même hauteur, de face, des deux côtés et de dos, sur fond uni ; les clients voient rarement le dos, alors incluez-le s’il porte une étiquette ou un détail.<br><br><sub>Réalisé avec RefVid sur Kling 3.0 Omni à partir de 3 photos de référence d'AERO 1 (sujet créé par IA), avec le prompt de ce modèle.</sub></details>
