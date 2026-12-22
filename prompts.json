@@ -1678,7 +1678,7 @@
     "seconds": 5,
     "ratio": "1:1",
     "sound": false,
-    "photoTip": "Every side faces the camera once as it turns, so photograph the product at the same height from the front, both sides and the back, on a plain background; shoppers rarely see the back, so include it if it carries a label or detail.",
+    "photoTip": "Photograph one single product, not a pair or a set, from all 4 sides: the front, both sides and the back, at the same height and in the same light on a plain background, so every side is shown as it turns.",
     "still": "a grey and orange running shoe on a plain light grey backdrop",
     "caption": "Made with RefVid on Kling 3.0 Omni from 3 reference photos of AERO 1 (an AI-made subject), with this template's prompt.",
     "url": "https://refvid.com/product-360-turntable",

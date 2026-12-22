@@ -375,7 +375,7 @@ Macro: a ponta de [1] desliza sobre uma superfície creme lisa e deixa um único
 [1], com a aparência e as proporções das fotos de referência, está sozinho no centro do quadro sobre um fundo de estúdio liso sem emendas, sob luz de estúdio suave e uniforme, com o produto inteiro em foco nítido.
 ```
 
-<details><summary>Quais fotos funcionam melhor</summary><br>Ao girar, cada lado passa uma vez pela câmera, então fotografe o produto na mesma altura, de frente, dos dois lados e de costas, num fundo liso; o cliente quase nunca vê o verso, então inclua-o se ele tiver rótulo ou algum detalhe.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 3 fotos de referência de AERO 1 (um sujeito criado por IA), com o prompt deste modelo.</sub></details>
+<details><summary>Quais fotos funcionam melhor</summary><br>Fotografe um único produto, não um par nem um kit, pelos 4 lados: de frente, dos dois lados e de costas, na mesma altura e com a mesma luz num fundo liso, para que cada lado apareça enquanto ele gira.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 3 fotos de referência de AERO 1 (um sujeito criado por IA), com o prompt deste modelo.</sub></details>
 
 ### Outdoor 3D
 

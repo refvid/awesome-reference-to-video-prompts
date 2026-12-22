@@ -375,7 +375,7 @@ Makro: Die Mine von [1] gleitet über eine glatte cremefarbene Fläche und hinte
 [1], in Aussehen und Proportionen wie auf den Referenzbildern, steht allein in der Bildmitte vor einem schlichten nahtlosen Studiohintergrund, weiches gleichmäßiges Studiolicht, das ganze Produkt scharf im Fokus.
 ```
 
-<details><summary>Welche Fotos am besten funktionieren</summary><br>Beim Drehen zeigt jede Seite einmal zur Kamera, also fotografiere das Produkt auf gleicher Höhe von vorn, von beiden Seiten und von hinten vor schlichtem Hintergrund; die Rückseite sehen Käufer sonst selten, also nimm sie mit, wenn sie ein Etikett oder Detail trägt.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 3 Referenzfotos von AERO 1 (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Fotografiere ein einzelnes Produkt, kein Paar und kein Set, von allen 4 Seiten: von vorn, von beiden Seiten und von hinten, auf gleicher Höhe und im gleichen Licht vor schlichtem Hintergrund, damit beim Drehen jede Seite zu sehen ist.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 3 Referenzfotos von AERO 1 (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
 
 ### 3D-Billboard
 
