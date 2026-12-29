@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#inhalt)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#inhalt)
 
-77 getestete Prompts für KI-Videos, in denen **dieselbe Person, dasselbe Haustier oder dasselbe Produkt in jeder Einstellung** zu sehen ist. Jeder Eintrag zeigt den Prompt, die Referenzfotos, den fertigen Clip und die Einstellungen – jeder Clip wurde wirklich mit genau diesem Prompt erzeugt.
+78 getestete Prompts für KI-Videos, in denen **dieselbe Person, dasselbe Haustier oder dasselbe Produkt in jeder Einstellung** zu sehen ist. Jeder Eintrag zeigt den Prompt, die Referenzfotos, den fertigen Clip und die Einstellungen – jeder Clip wurde wirklich mit genau diesem Prompt erzeugt.
 
 Reference-to-Video heißt: Du gibst dem Modell ein paar Fotos deines Motivs, und es hält Gesicht, Fell oder Produkt im ganzen Clip gleich. Die Prompts funktionieren mit Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu und anderen Reference-to-Video-Modellen; `[1]`, `[2]` stehen für den ersten und zweiten Satz Referenzfotos.
 
@@ -55,7 +55,7 @@ GitHub zeigt nur Standbilder. Alle Clips laufen in der [Vorlagengalerie von RefV
 
 </details>
 
-<details><summary><b>Personen</b> (24)</summary>
+<details><summary><b>Personen</b> (25)</summary>
 
 - [Roadtrip](#roadtrip)
 - [Geburtstagsgruß](#geburtstagsgruß)
@@ -64,6 +64,7 @@ GitHub zeigt nur Standbilder. Alle Clips laufen in der [Vorlagengalerie von RefV
 - [Weihnachtsgruß](#weihnachtsgruß)
 - [Strand im Abendrot](#strand-im-abendrot)
 - [Mode-Lookbook](#mode-lookbook)
+- [Front Row](#front-row)
 - [Fitness-Coach](#fitness-coach)
 - [Bettlaken-Geist](#bettlaken-geist)
 - [Kostüm-Anprobe](#kostüm-anprobe)
@@ -851,6 +852,24 @@ Einstellung 3: Nahaufnahme, wie sich [1] über die Schulter zur Kamera dreht, mi
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die drei Einstellungen zeigen dich frontal beim Gehen, aus tiefem seitlichem Winkel und beim Blick über die Schulter, also füge ein Ganzkörperfoto von vorn, eine Seitenansicht und eins mit Blick zurück hinzu, das frontale scharf und gut ausgeleuchtet.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 4 Referenzfotos von Mia (ein KI-generiertes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
+
+### Front Row
+
+<p>
+<a href="https://refvid.com/de/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="eine Frau im smaragdgrünen Satinblazer in der ersten Reihe einer Modenschau, den Blick direkt in die Kamera gerichtet"></a>
+<b>Modell</b>&nbsp; Muse Video 2<br>
+<b>Clip</b>&nbsp; 10 s · 9:16 · mit Ton<br>
+<b>Motive</b>&nbsp; <code>[1]</code> du<br><br>
+<b>Referenzfotos</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="Referenzfoto: Front Row"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="Referenzfoto: Front Row"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="Referenzfoto: Front Row"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="Referenzfoto: Front Row"><br><br>
+<a href="https://refvid.com/de/fashion-show-front-row"><b>▶ Clip ansehen und mit deinen Fotos erstellen</b></a>
+</p>
+<br clear="left">
+
+```text
+Eine einzige durchgehende Teleaufnahme quer über den dunklen Laufsteg einer Modenschau, keine Schnitte. Warmes, bernsteinfarbenes Laufsteglicht, sehr geringe Schärfentiefe. Den Anfang macht das Kleid: Ein weißes Tüllkleid mit Pailletten zieht ganz dicht an der Linse vorbei, unscharf, und füllt das gesamte Bild. Während es das Bild verlässt, gibt es den Blick auf [1] frei, sitzend in der ersten Reihe, ab der Taille zu sehen, die Augen seitlich auf den Laufsteg gerichtet. Bis zur Mitte des Clips fährt die Kamera langsam auf das Gesicht von [1] zu, der Blick bleibt auf dem Laufsteg, einmal Blinzeln. In der Mitte des Clips, in enger Nahaufnahme, dreht [1] den Kopf und schaut direkt in die Linse, ruhig, mit geschlossenen Lippen, und hält den Blick. Dann zoomt die Kamera schnell zurück bis zur Ansicht ab der Taille, und [1] lächelt leicht mit geschlossenen Lippen. In den letzten Augenblicken schaut [1] wieder auf den Laufsteg. Die anderen Gäste tragen Schwarz, bleiben sitzen und schauen auf den Laufsteg. Ton: langsame, tiefe Laufstegmusik, leises Gemurmel im Publikum, Kameraverschlüsse, das Rascheln von Tüll. Niemand spricht. Kein Text, keine Untertitel und keine Logos im Bild.
+```
+
+<details><summary>Welche Fotos am besten funktionieren</summary><br>Die Heranfahrt der Kamera endet auf deinem Gesicht, also beginne mit einem scharfen Foto von vorn bei gleichmäßigem Licht. Ergänze eine Dreiviertelansicht, eine Nahaufnahme und ein Foto im Sitzen oder ab der Taille in dem Outfit, das du tragen willst, alle ohne Sonnenbrille.<br><br><sub>Mit RefVid auf Muse Video 2 erstellt, aus 4 Referenzfotos von Amara (ein KI-generiertes Motiv), gleich im ersten Versuch.</sub></details>
 
 ### Fitness-Coach
 

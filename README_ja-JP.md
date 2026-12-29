@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#目次)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#目次)
 
-**同じ人物・ペット・商品をすべてのカットで保つ** AI 動画のための、検証済みプロンプト 77 本。各項目にプロンプト、使った参照写真、完成クリップ、設定を載せています。どのクリップも、そのプロンプトそのままで実際に生成したものです。
+**同じ人物・ペット・商品をすべてのカットで保つ** AI 動画のための、検証済みプロンプト 78 本。各項目にプロンプト、使った参照写真、完成クリップ、設定を載せています。どのクリップも、そのプロンプトそのままで実際に生成したものです。
 
 Reference-to-video とは、被写体の写真を数枚モデルに渡すと、その顔・毛並み・商品をクリップ全体で同じに保つ方式です。ここのプロンプトは Kling 4、Kling 3.0 Omni、Seedance、Wan、Vidu などの reference-to-video モデルで使えます。`[1]`、`[2]` は 1 組目・2 組目の参照写真を指します。
 
@@ -55,7 +55,7 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 
 </details>
 
-<details><summary><b>人物</b> (24)</summary>
+<details><summary><b>人物</b> (25)</summary>
 
 - [ロードトリップ](#ロードトリップ)
 - [誕生日メッセージ](#誕生日メッセージ)
@@ -64,6 +64,7 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 - [クリスマスメッセージ](#クリスマスメッセージ)
 - [海辺の夕日](#海辺の夕日)
 - [ファッションルックブック](#ファッションルックブック)
+- [ショーの最前列](#ショーの最前列)
 - [フィットネスコーチ](#フィットネスコーチ)
 - [シーツおばけ](#シーツおばけ)
 - [コスチューム試着](#コスチューム試着)
@@ -851,6 +852,24 @@ GitHub では静止画しか表示できません。全クリップは [RefVid �
 ```
 
 <details><summary>うまくいく写真</summary><br>3つのカットは、正面から歩く姿、低い横からのアングル、肩越しに振り返る姿なので、全身の正面写真、横からの写真、振り返った写真を加えてください。正面の写真は明るく鮮明に。<br><br><sub>RefVidでKling 3.0 Omniを使い、Mia（AIで作成した被写体）の参照写真4枚から、このテンプレートのプロンプトで作成しました。</sub></details>
+
+### ショーの最前列
+
+<p>
+<a href="https://refvid.com/ja/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="ファッションショーの最前列でカメラをまっすぐ見つめる、エメラルド色のサテンブレザーの女性"></a>
+<b>モデル</b>&nbsp; Muse Video 2<br>
+<b>クリップ</b>&nbsp; 10 s · 9:16 · 音声あり<br>
+<b>被写体</b>&nbsp; <code>[1]</code> あなた<br><br>
+<b>参照写真</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="参照写真: ショーの最前列"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="参照写真: ショーの最前列"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="参照写真: ショーの最前列"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="参照写真: ショーの最前列"><br><br>
+<a href="https://refvid.com/ja/fashion-show-front-row"><b>▶ クリップを見て、自分の写真で作る</b></a>
+</p>
+<br clear="left">
+
+```text
+暗いファッションショーのランウェイの向こう側から望遠レンズで撮る、カットなしの連続した1ショット。ランウェイの照明は暖かいアンバー色、被写界深度はごく浅い。冒頭はドレスから始まる。白いスパンコールのチュールドレスが、ピントの外れたままレンズのすぐ前を歩いて横切り、画面全体を覆う。ドレスが画面から抜けると、最前列に座る[1]が腰から上の画角で現れ、横のランウェイを見ている。動画の半ばまで、カメラが[1]の顔に向かってゆっくり寄っていく。[1]はランウェイを見つめたまま、一度だけまばたきをする。ちょうど半ばで、顔の大きなアップの中、[1]が振り向いてレンズをまっすぐ見る。落ち着いた表情で唇は閉じ、そのまま視線を保つ。続いてカメラが腰から上の画角まで素早く引き、[1]は口を閉じたまま小さく微笑む。最後の瞬間、[1]はランウェイに目を戻す。ほかの観客は黒い服で、座ったままランウェイを見ている。音：ゆったりとした重低音のランウェイ音楽、客席の静かなざわめき、カメラのシャッター音、チュールの衣擦れ。誰も話さない。画面に文字、字幕、ロゴは入れない。
+```
+
+<details><summary>うまくいく写真</summary><br>カメラは最後にあなたの顔まで寄るので、まず均一な明るさで撮った鮮明な正面写真を用意してください。そこに斜めからの写真、顔のアップ、着たい服で座っている写真か腰から上の写真を1枚足します。どれもサングラスなしで。<br><br><sub>RefVidでMuse Video 2を使い、Amara（AIで作成した被写体）の参照写真4枚から、1回のテイクで作成しました。</sub></details>
 
 ### フィットネスコーチ
 

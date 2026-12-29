@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#contents)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#contents)
 
-77 tested prompts for AI videos that keep **the same character, pet or product in every shot**. Each entry has the prompt, the reference photos it was made from, the finished clip and the settings, and every clip was really generated with that exact prompt.
+78 tested prompts for AI videos that keep **the same character, pet or product in every shot**. Each entry has the prompt, the reference photos it was made from, the finished clip and the settings, and every clip was really generated with that exact prompt.
 
 Reference-to-video means you give the model a few photos of your subject and it keeps that face, coat or product the same across the whole clip. The prompts here work with Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu and other reference-to-video models; `[1]`, `[2]` stand for the first and second set of reference photos.
 
@@ -55,7 +55,7 @@ GitHub shows stills only. Every clip plays on [RefVid's template gallery](https:
 
 </details>
 
-<details><summary><b>People</b> (24)</summary>
+<details><summary><b>People</b> (25)</summary>
 
 - [Road Trip](#road-trip)
 - [Birthday Greeting](#birthday-greeting)
@@ -64,6 +64,7 @@ GitHub shows stills only. Every clip plays on [RefVid's template gallery](https:
 - [Christmas Greeting](#christmas-greeting)
 - [Beach Sunset](#beach-sunset)
 - [Fashion Lookbook](#fashion-lookbook)
+- [Front Row](#front-row)
 - [Fitness Coach](#fitness-coach)
 - [Bedsheet Ghost](#bedsheet-ghost)
 - [Costume Try-On](#costume-try-on)
@@ -851,6 +852,24 @@ Shot 3: Close-up as [1] turns over the shoulder toward the camera with a slight 
 ```
 
 <details><summary>Which photos work best</summary><br>The three shots show you walking head-on, from a low side angle and turning over your shoulder, so add a full-length front photo, a side view and one glancing back, with the face-on one sharp and well lit.<br><br><sub>Made with RefVid on Kling 3.0 Omni from 4 reference photos of Mia (an AI-made subject), with this template's prompt.</sub></details>
+
+### Front Row
+
+<p>
+<a href="https://refvid.com/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="a woman in an emerald satin blazer in the front row of a fashion show, looking straight into the camera"></a>
+<b>Model</b>&nbsp; Muse Video 2<br>
+<b>Clip</b>&nbsp; 10 s · 9:16 · sound<br>
+<b>Subjects</b>&nbsp; <code>[1]</code> you<br><br>
+<b>Reference photos</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="Reference photo: Front Row"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="Reference photo: Front Row"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="Reference photo: Front Row"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="Reference photo: Front Row"><br><br>
+<a href="https://refvid.com/fashion-show-front-row"><b>▶ Watch the clip and make it with your photos</b></a>
+</p>
+<br clear="left">
+
+```text
+One continuous telephoto shot from across a dark fashion show runway, no cuts. Warm amber runway light, very shallow depth of field. It opens on the gown: a white sequinned tulle gown walks past very close to the lens, out of focus, and fills the whole frame. As it leaves the frame it uncovers [1], seated in the front row, seen from the waist up, watching the runway to the side. Until halfway through the clip the camera pushes in slowly toward the face of [1], who keeps watching the runway and blinks once. Halfway through, in a tight close-up, [1] turns and looks straight into the lens, calm, lips closed, and holds the look. Then the camera zooms back out fast to the waist-up view and [1] gives a small closed-lip smile. In the last moments [1] looks back at the runway. The other guests wear black, stay seated and watch the runway. Sound: slow deep runway music, soft crowd murmur, camera shutters, the rustle of tulle. Nobody speaks. No text, captions or logos in the picture.
+```
+
+<details><summary>Which photos work best</summary><br>The camera ends its push-in on your face, so start with a sharp front photo in even light. Add a three-quarter view, a close-up and one seated or waist-up photo in the outfit you want to wear, all without sunglasses.<br><br><sub>Made with RefVid on Muse Video 2 from 4 reference photos of Amara (an AI-made subject), in one take.</sub></details>
 
 ### Fitness Coach
 

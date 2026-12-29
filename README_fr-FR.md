@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#sommaire)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#sommaire)
 
-77 prompts testés pour des vidéos IA qui gardent **le même personnage, animal ou produit dans chaque plan**. Chaque entrée donne le prompt, les photos de référence utilisées, le clip final et les réglages, et chaque clip a vraiment été généré avec ce prompt exact.
+78 prompts testés pour des vidéos IA qui gardent **le même personnage, animal ou produit dans chaque plan**. Chaque entrée donne le prompt, les photos de référence utilisées, le clip final et les réglages, et chaque clip a vraiment été généré avec ce prompt exact.
 
 Reference-to-video : vous donnez au modèle quelques photos de votre sujet et il garde ce visage, ce pelage ou ce produit identique sur tout le clip. Ces prompts fonctionnent avec Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu et d'autres modèles reference-to-video ; `[1]`, `[2]` désignent le premier et le deuxième jeu de photos de référence.
 
@@ -55,7 +55,7 @@ GitHub n'affiche que des images fixes. Tous les clips se lisent dans la [galerie
 
 </details>
 
-<details><summary><b>Personnes</b> (24)</summary>
+<details><summary><b>Personnes</b> (25)</summary>
 
 - [Road trip](#road-trip)
 - [Vœux d’anniversaire](#vœux-danniversaire)
@@ -64,6 +64,7 @@ GitHub n'affiche que des images fixes. Tous les clips se lisent dans la [galerie
 - [Vœux de Noël](#vœux-de-noël)
 - [Coucher de soleil](#coucher-de-soleil)
 - [Lookbook mode](#lookbook-mode)
+- [Front row](#front-row)
 - [Coach sportif](#coach-sportif)
 - [Fantôme en drap](#fantôme-en-drap)
 - [Essayage de costumes](#essayage-de-costumes)
@@ -851,6 +852,24 @@ Plan 3: Gros plan : [1] se retourne par-dessus l'épaule vers la caméra avec un
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>Les trois plans vous montrent marchant de face, en contre-plongée de profil puis vous retournant par-dessus l’épaule : ajoutez une photo en pied de face, une de profil et une où vous regardez en arrière, celle de face nette et bien éclairée.<br><br><sub>Réalisé avec RefVid sur Kling 3.0 Omni à partir de 4 photos de référence de Mia (un sujet généré par IA), avec le prompt de ce modèle.</sub></details>
+
+### Front row
+
+<p>
+<a href="https://refvid.com/fr/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="une femme en blazer de satin vert émeraude au premier rang d’un défilé de mode, le regard droit vers la caméra"></a>
+<b>Modèle</b>&nbsp; Muse Video 2<br>
+<b>Clip</b>&nbsp; 10 s · 9:16 · avec son<br>
+<b>Sujets</b>&nbsp; <code>[1]</code> vous<br><br>
+<b>Photos de référence</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="Photo de référence: Front row"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="Photo de référence: Front row"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="Photo de référence: Front row"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="Photo de référence: Front row"><br><br>
+<a href="https://refvid.com/fr/fashion-show-front-row"><b>▶ Voir le clip et le faire avec vos photos</b></a>
+</p>
+<br clear="left">
+
+```text
+Un seul plan continu au téléobjectif, depuis l’autre côté du podium sombre d’un défilé de mode, sans coupe. Lumière de podium chaude et ambrée, très faible profondeur de champ. Le plan s’ouvre sur la robe : une robe en tulle blanc à sequins passe tout près de l’objectif, floue, et remplit toute l’image. En sortant du cadre, elle révèle [1] en position assise au premier rang, cadrage à la taille, le regard tourné de côté vers le podium. Jusqu’à la moitié du clip, la caméra avance lentement vers le visage de [1], qui continue de regarder le podium et cligne des yeux une fois. À la moitié du clip, en gros plan serré, [1] tourne la tête et regarde droit dans l’objectif, calme, lèvres fermées, et soutient le regard. Puis la caméra recule vite jusqu’au cadrage à la taille et [1] esquisse un petit sourire, lèvres fermées. Dans les derniers instants, [1] regarde à nouveau le podium. Les autres invités, en noir, restent assis et regardent le podium. Son : musique de défilé lente et grave, léger murmure du public, déclencheurs d’appareils photo, froissement du tulle. Personne ne parle. Aucun texte, sous-titre ni logo à l’image.
+```
+
+<details><summary>Les photos qui marchent le mieux</summary><br>La caméra termine son avancée sur votre visage : commencez par une photo nette de face, en lumière régulière. Ajoutez une vue de trois quarts, un gros plan et une photo en position assise ou cadrée à la taille dans la tenue que vous voulez porter, toujours sans lunettes de soleil.<br><br><sub>Réalisé avec RefVid sur Muse Video 2 à partir de 4 photos de référence d’Amara (un sujet généré par IA), en une seule prise.</sub></details>
 
 ### Coach sportif
 

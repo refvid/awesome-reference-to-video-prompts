@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#目录)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#目录)
 
-77 条经过实测的 AI 视频提示词，**每个镜头里都是同一个角色、宠物或产品**。每一条都附有提示词、所用的参考图、成片和设置，每段视频都确实是用这条提示词原样生成的。
+78 条经过实测的 AI 视频提示词，**每个镜头里都是同一个角色、宠物或产品**。每一条都附有提示词、所用的参考图、成片和设置，每段视频都确实是用这条提示词原样生成的。
 
 参考生视频（reference-to-video）就是把主体的几张照片交给模型，让那张脸、那身毛色或那件产品在整段视频里保持不变。这里的提示词适用于 Kling 4、Kling 3.0 Omni、Seedance、Wan、Vidu 等参考生视频模型；`[1]`、`[2]` 分别代表第一组和第二组参考图。
 
@@ -55,7 +55,7 @@ GitHub 上只能看到静态图。所有视频都能在 [RefVid 模板库](https
 
 </details>
 
-<details><summary><b>人物</b> (24)</summary>
+<details><summary><b>人物</b> (25)</summary>
 
 - [公路旅行](#公路旅行)
 - [生日祝福](#生日祝福)
@@ -64,6 +64,7 @@ GitHub 上只能看到静态图。所有视频都能在 [RefVid 模板库](https
 - [圣诞毛衣祝福](#圣诞毛衣祝福)
 - [沙滩日落](#沙滩日落)
 - [时尚 Lookbook](#时尚-lookbook)
+- [秀场前排](#秀场前排)
 - [健身教练](#健身教练)
 - [床单鬼](#床单鬼)
 - [服装试穿](#服装试穿)
@@ -851,6 +852,24 @@ GitHub 上只能看到静态图。所有视频都能在 [RefVid 模板库](https
 ```
 
 <details><summary>哪些照片效果最好</summary><br>三个镜头分别是你迎面走来、低角度侧拍，以及回眸转身，所以请补充一张正面全身照、一张侧面照和一张回头看的照片，其中正脸那张要清晰、光线好。<br><br><sub>由 RefVid 使用 Kling 3.0 Omni 制作，基于 Mia（AI 生成的主体）的 4 张参考图和本模板的提示词。</sub></details>
+
+### 秀场前排
+
+<p>
+<a href="https://refvid.com/zh/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="身穿祖母绿缎面西装外套的女士坐在时装秀前排，直视镜头"></a>
+<b>模型</b>&nbsp; Muse Video 2<br>
+<b>视频</b>&nbsp; 10 s · 9:16 · 有声<br>
+<b>主体</b>&nbsp; <code>[1]</code> 你<br><br>
+<b>参考图</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="参考图: 秀场前排"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="参考图: 秀场前排"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="参考图: 秀场前排"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="参考图: 秀场前排"><br><br>
+<a href="https://refvid.com/zh/fashion-show-front-row"><b>▶ 观看视频，并用你的照片做一条</b></a>
+</p>
+<br clear="left">
+
+```text
+一镜到底，没有剪切。长焦镜头，从昏暗的时装秀 T 台对面拍过去。暖琥珀色的 T 台灯光，景深极浅。开场就是礼服：一条白色亮片薄纱礼服紧贴着镜头走过，处于失焦状态，占满整个画面。礼服离开画面后，露出坐在前排的[1]，画面取腰部以上，[1]正看着一侧的 T 台。直到视频过半，镜头持续朝[1]的脸慢慢推近，[1]一直看着 T 台，眨了一下眼。视频正好过半时，在紧凑的脸部特写里，[1]转过头直视镜头，神情平静，嘴唇闭着，保持对视。随后镜头快速拉远，回到腰部以上的画面，[1]闭着嘴浅浅一笑。最后一刻，[1]重新看向 T 台。其他观众身穿黑色衣服，一直坐着看秀。声音：缓慢低沉的秀场音乐、观众轻轻的低语、相机快门声、薄纱的沙沙声。没有人说话。画面里没有文字、字幕或标志。
+```
+
+<details><summary>哪些照片效果最好</summary><br>镜头最后会推近到你的脸上，所以先放一张光线均匀、清晰的正脸照，再加一张四分之三侧脸、一张近景，以及一张穿着你想穿的那身衣服、坐着或腰部以上的照片。每一张都不要戴墨镜。<br><br><sub>由 RefVid 使用 Muse Video 2 制作，基于 Amara（AI 生成的主体）的 4 张参考图，一次生成完成。</sub></details>
 
 ### 健身教练
 

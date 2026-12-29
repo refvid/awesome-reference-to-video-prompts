@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#contenido)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#contenido)
 
-77 prompts probados para vídeos con IA que mantienen **el mismo personaje, mascota o producto en cada plano**. Cada entrada incluye el prompt, las fotos de referencia usadas, el clip final y los ajustes, y cada clip se generó de verdad con ese prompt exacto.
+78 prompts probados para vídeos con IA que mantienen **el mismo personaje, mascota o producto en cada plano**. Cada entrada incluye el prompt, las fotos de referencia usadas, el clip final y los ajustes, y cada clip se generó de verdad con ese prompt exacto.
 
 Reference-to-video significa que le das al modelo unas fotos de tu sujeto y mantiene esa cara, ese pelaje o ese producto igual en todo el clip. Estos prompts funcionan con Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu y otros modelos reference-to-video; `[1]`, `[2]` son el primer y el segundo grupo de fotos de referencia.
 
@@ -55,7 +55,7 @@ GitHub solo muestra imágenes fijas. Todos los clips se reproducen en la [galer�
 
 </details>
 
-<details><summary><b>Personas</b> (24)</summary>
+<details><summary><b>Personas</b> (25)</summary>
 
 - [Viaje por carretera](#viaje-por-carretera)
 - [Feliz cumpleaños](#feliz-cumpleaños)
@@ -64,6 +64,7 @@ GitHub solo muestra imágenes fijas. Todos los clips se reproducen en la [galer�
 - [Felicitación navideña](#felicitación-navideña)
 - [Atardecer en la playa](#atardecer-en-la-playa)
 - [Lookbook de moda](#lookbook-de-moda)
+- [Primera fila](#primera-fila)
 - [Entrenador fitness](#entrenador-fitness)
 - [Fantasma de sábana](#fantasma-de-sábana)
 - [Prueba de disfraces](#prueba-de-disfraces)
@@ -851,6 +852,24 @@ Plano 3: Primer plano mientras [1] gira el hombro hacia la cámara con una leve 
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>Las tres tomas te muestran caminando de frente, desde un ángulo lateral bajo y girándote por encima del hombro, así que añade una foto de cuerpo entero de frente, una de lado y otra mirando atrás, la frontal nítida y bien iluminada.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 4 fotos de referencia de Mia (un sujeto creado con IA), con el prompt de esta plantilla.</sub></details>
+
+### Primera fila
+
+<p>
+<a href="https://refvid.com/es/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="una mujer con blazer de satén verde esmeralda en la primera fila de un desfile de moda, mirando directamente a la cámara"></a>
+<b>Modelo</b>&nbsp; Muse Video 2<br>
+<b>Clip</b>&nbsp; 10 s · 9:16 · con sonido<br>
+<b>Sujetos</b>&nbsp; <code>[1]</code> tú<br><br>
+<b>Fotos de referencia</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="Foto de referencia: Primera fila"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="Foto de referencia: Primera fila"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="Foto de referencia: Primera fila"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="Foto de referencia: Primera fila"><br><br>
+<a href="https://refvid.com/es/fashion-show-front-row"><b>▶ Ver el clip y hacerlo con tus fotos</b></a>
+</p>
+<br clear="left">
+
+```text
+Una sola toma continua con teleobjetivo desde el otro lado de la pasarela oscura de un desfile de moda, sin cortes. Luz de pasarela cálida, color ámbar, con muy poca profundidad de campo. Empieza con el vestido: un vestido de tul blanco con lentejuelas pasa muy cerca del objetivo, desenfocado, y llena todo el encuadre. Al salir del encuadre descubre a [1] en su asiento de primera fila, de cintura para arriba, mirando hacia un lado, a la pasarela. Hasta la mitad del clip, la cámara se acerca despacio a la cara de [1], que sigue mirando la pasarela y parpadea una vez. A la mitad del clip, en un primer plano cerrado, [1] gira la cabeza y mira directamente al objetivo, con calma, los labios cerrados, y sostiene la mirada. Después la cámara se aleja rápido hasta el plano de cintura para arriba y [1] sonríe levemente con los labios cerrados. En los últimos instantes, [1] vuelve a mirar la pasarela. El resto del público viste de negro, sigue sentado y mira la pasarela. Sonido: música de pasarela lenta y grave, murmullo suave del público, disparos de cámara, el roce del tul. Nadie habla. Sin texto, subtítulos ni logotipos en la imagen.
+```
+
+<details><summary>Qué fotos funcionan mejor</summary><br>La cámara termina su acercamiento en tu cara, así que empieza con una foto nítida de frente y con luz uniforme. Añade una de tres cuartos, un primer plano y otra en un asiento o de cintura para arriba con la ropa que quieras llevar, todas sin gafas de sol.<br><br><sub>Hecho con RefVid en Muse Video 2 a partir de 4 fotos de referencia de Amara (un sujeto creado con IA), en una sola toma.</sub></details>
 
 ### Entrenador fitness
 
