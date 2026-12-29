@@ -4,9 +4,9 @@
 
 # Awesome Reference-to-Video Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-77-blue)](#목차)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/refvid/awesome-reference-to-video-prompts?style=social)](https://github.com/refvid/awesome-reference-to-video-prompts) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE) [![Prompts](https://img.shields.io/badge/prompts-78-blue)](#목차)
 
-**모든 장면에서 같은 인물·반려동물·제품을 유지하는** AI 영상용 검증된 프롬프트 77개. 항목마다 프롬프트, 사용한 참조 사진, 완성 클립, 설정이 있고, 모든 클립은 그 프롬프트 그대로 실제로 생성했습니다.
+**모든 장면에서 같은 인물·반려동물·제품을 유지하는** AI 영상용 검증된 프롬프트 78개. 항목마다 프롬프트, 사용한 참조 사진, 완성 클립, 설정이 있고, 모든 클립은 그 프롬프트 그대로 실제로 생성했습니다.
 
 Reference-to-video는 피사체 사진 몇 장을 모델에 주면 그 얼굴·털·제품을 클립 전체에서 똑같이 유지하는 방식입니다. 이 프롬프트는 Kling 4, Kling 3.0 Omni, Seedance, Wan, Vidu 등 reference-to-video 모델에서 쓸 수 있습니다. `[1]`, `[2]`는 첫 번째·두 번째 참조 사진 묶음입니다.
 
@@ -55,7 +55,7 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 
 </details>
 
-<details><summary><b>인물</b> (24)</summary>
+<details><summary><b>인물</b> (25)</summary>
 
 - [로드 트립](#로드-트립)
 - [생일 축하](#생일-축하)
@@ -64,6 +64,7 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 - [크리스마스 인사](#크리스마스-인사)
 - [해변의 노을](#해변의-노을)
 - [패션 룩북](#패션-룩북)
+- [패션쇼 맨 앞줄](#패션쇼-맨-앞줄)
 - [피트니스 코치](#피트니스-코치)
 - [이불 유령](#이불-유령)
 - [코스튬 피팅](#코스튬-피팅)
@@ -851,6 +852,24 @@ GitHub에서는 정지 이미지만 보입니다. 모든 클립은 [RefVid 템�
 ```
 
 <details><summary>잘 되는 사진</summary><br>세 장면은 정면으로 걷는 모습, 낮은 옆 앵글, 어깨 너머로 돌아보는 모습이라, 전신 정면 사진, 옆모습, 뒤돌아보는 사진을 넣어 주세요. 정면 사진은 밝고 선명하게요.<br><br><sub>RefVid에서 Kling 3.0 Omni 모델로 만들었어요. 미아(AI로 만든 피사체)의 참고 사진 4장과 이 템플릿의 프롬프트를 사용했어요.</sub></details>
+
+### 패션쇼 맨 앞줄
+
+<p>
+<a href="https://refvid.com/ko/fashion-show-front-row"><img src="media/fashion-show-front-row/poster.jpg" height="240" align="left" alt="패션쇼 맨 앞줄에서 카메라를 똑바로 바라보는 에메랄드색 새틴 블레이저 차림의 여자"></a>
+<b>모델</b>&nbsp; Muse Video 2<br>
+<b>클립</b>&nbsp; 10 s · 9:16 · 소리 있음<br>
+<b>피사체</b>&nbsp; <code>[1]</code> 당신<br><br>
+<b>참조 사진</b><br><img src="media/fashion-show-front-row/ref-1.jpg" height="56" alt="참조 사진: 패션쇼 맨 앞줄"> <img src="media/fashion-show-front-row/ref-2.jpg" height="56" alt="참조 사진: 패션쇼 맨 앞줄"> <img src="media/fashion-show-front-row/ref-3.jpg" height="56" alt="참조 사진: 패션쇼 맨 앞줄"> <img src="media/fashion-show-front-row/ref-4.jpg" height="56" alt="참조 사진: 패션쇼 맨 앞줄"><br><br>
+<a href="https://refvid.com/ko/fashion-show-front-row"><b>▶ 클립 보고 내 사진으로 만들기</b></a>
+</p>
+<br clear="left">
+
+```text
+어두운 패션쇼 런웨이 건너편에서 망원 렌즈로 찍은, 컷 없이 이어지는 한 장면. 따뜻한 앰버색 런웨이 조명, 아주 얕은 피사계 심도. 장면은 드레스로 시작합니다. 흰 스팽글 튤 드레스가 초점이 나간 채 렌즈 바로 앞을 걸어 지나가며 화면 전체를 채웁니다. 드레스가 화면을 벗어나면 맨 앞줄에 앉은 [1]이(가) 허리 위로 드러나고, 옆쪽 런웨이를 보고 있습니다. 클립의 절반에 이를 때까지 카메라가 [1]의 얼굴 쪽으로 천천히 다가갑니다. [1]은(는) 계속 런웨이를 보며 눈을 한 번 깜빡입니다. 클립의 절반 지점에서, 얼굴을 꽉 채운 클로즈업으로 [1]이(가) 고개를 돌려 렌즈를 똑바로 바라봅니다. 차분한 표정으로 입술을 다문 채 시선을 유지합니다. 이어서 카메라가 허리 위가 보이는 화면까지 빠르게 뒤로 빠지고, [1]이(가) 입을 다문 채 살짝 미소 짓습니다. 마지막 순간에 [1]이(가) 다시 런웨이를 봅니다. 다른 관객들은 검은 옷을 입고 자리에 앉은 채 런웨이를 봅니다. 소리: 느리고 깊은 런웨이 음악, 객석의 나지막한 웅성거림, 카메라 셔터 소리, 튤이 스치는 소리. 아무도 말하지 않습니다. 화면에 글자, 자막, 로고는 없습니다.
+```
+
+<details><summary>잘 되는 사진</summary><br>카메라가 다가와 얼굴에서 멈추니, 빛이 고른 선명한 정면 사진부터 넣으세요. 여기에 비스듬히 찍은 얼굴 사진, 클로즈업, 그리고 입고 싶은 옷차림으로 앉아 있거나 허리 위가 나온 사진을 한 장씩 더하세요. 모두 선글라스 없이요.<br><br><sub>RefVid에서 Muse Video 2 모델로, Amara(AI로 만든 피사체)의 참고 사진 4장을 사용해 한 번의 테이크로 만들었어요.</sub></details>
 
 ### 피트니스 코치
 

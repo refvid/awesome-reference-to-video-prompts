@@ -537,6 +537,37 @@
     ]
   },
   {
+    "slug": "fashion-show-front-row",
+    "name": "Front Row",
+    "category": "person",
+    "subjects": [
+      {
+        "slot": "[1]",
+        "role": "you",
+        "kind": "person"
+      }
+    ],
+    "shots": [
+      "One continuous telephoto shot from across a dark fashion show runway, no cuts. Warm amber runway light, very shallow depth of field. It opens on the gown: a white sequinned tulle gown walks past very close to the lens, out of focus, and fills the whole frame. As it leaves the frame it uncovers [1], seated in the front row, seen from the waist up, watching the runway to the side. Until halfway through the clip the camera pushes in slowly toward the face of [1], who keeps watching the runway and blinks once. Halfway through, in a tight close-up, [1] turns and looks straight into the lens, calm, lips closed, and holds the look. Then the camera zooms back out fast to the waist-up view and [1] gives a small closed-lip smile. In the last moments [1] looks back at the runway. The other guests wear black, stay seated and watch the runway. Sound: slow deep runway music, soft crowd murmur, camera shutters, the rustle of tulle. Nobody speaks. No text, captions or logos in the picture."
+    ],
+    "prompt": "One continuous telephoto shot from across a dark fashion show runway, no cuts. Warm amber runway light, very shallow depth of field. It opens on the gown: a white sequinned tulle gown walks past very close to the lens, out of focus, and fills the whole frame. As it leaves the frame it uncovers [1], seated in the front row, seen from the waist up, watching the runway to the side. Until halfway through the clip the camera pushes in slowly toward the face of [1], who keeps watching the runway and blinks once. Halfway through, in a tight close-up, [1] turns and looks straight into the lens, calm, lips closed, and holds the look. Then the camera zooms back out fast to the waist-up view and [1] gives a small closed-lip smile. In the last moments [1] looks back at the runway. The other guests wear black, stay seated and watch the runway. Sound: slow deep runway music, soft crowd murmur, camera shutters, the rustle of tulle. Nobody speaks. No text, captions or logos in the picture.",
+    "model": "Muse Video 2",
+    "seconds": 10,
+    "ratio": "9:16",
+    "sound": true,
+    "photoTip": "The camera ends its push-in on your face, so start with a sharp front photo in even light. Add a three-quarter view, a close-up and one seated or waist-up photo in the outfit you want to wear, all without sunglasses.",
+    "still": "a woman in an emerald satin blazer in the front row of a fashion show, looking straight into the camera",
+    "caption": "Made with RefVid on Muse Video 2 from 4 reference photos of Amara (an AI-made subject), in one take.",
+    "url": "https://refvid.com/fashion-show-front-row",
+    "poster": "media/fashion-show-front-row/poster.jpg",
+    "refs": [
+      "media/fashion-show-front-row/ref-1.jpg",
+      "media/fashion-show-front-row/ref-2.jpg",
+      "media/fashion-show-front-row/ref-3.jpg",
+      "media/fashion-show-front-row/ref-4.jpg"
+    ]
+  },
+  {
     "slug": "figure-turntable-showcase",
     "name": "Figure 360",
     "category": "thing",
