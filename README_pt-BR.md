@@ -521,7 +521,7 @@ Cena 2: Aproximação lenta em [1] enquanto a luz se assenta, o rótulo nítido 
 
 ```text
 Cena 1: Vídeo tipo selfie, com a câmera na mão, em um cômodo bem iluminado da casa: [1] segura [2] ao lado do rosto, sorri para a câmera do celular e diz: "Okay, I have to show you this one."
-Cena 2: Close de [2] na mão de [1], girado devagar até o rótulo ficar de frente para a câmera; depois [1] olha de volta para a câmera e assente com a cabeça. Luz natural do dia.
+Cena 2: Close: [1] segura [2] na mão e gira devagar até o rótulo ficar de frente para a câmera; depois [1] olha de volta para a câmera e assente com a cabeça. Luz natural do dia.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>O apresentador segura seu produto ao lado do rosto e depois o gira em close, então mande uma foto frontal nítida do apresentador e uma foto reta do rótulo; uma imagem do produto na mão ajuda a acertar o tamanho.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 7 fotos de referência de Mia e LUMEN (um elemento criado por IA), com uma versão anterior do prompt deste modelo.</sub></details>
@@ -750,7 +750,7 @@ Cena 3: O carro estacionado num mirante no alto de um penhasco ao pôr do sol, [
 <br clear="left">
 
 ```text
-Plano médio fechado de [1] em uma sala aconchegante segurando um bolinho com velas acesas em direção à câmera, depois sorrindo e dizendo com carinho: "Happy birthday! I hope this year is your best one yet." Luz quente de fim de tarde, luzes de fada ao fundo.
+Plano médio fechado: [1], em uma sala aconchegante, segura um bolinho com velas acesas em direção à câmera, depois sorri e diz com carinho: "Happy birthday! I hope this year is your best one yet." Luz quente de fim de tarde, luzes de fada ao fundo.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>É um único plano médio em que você fala atrás de um bolo com velas, então funciona melhor uma foto nítida de frente, enquadrada na altura do peito; uma luz interna quente ajuda o tom da sua pele a combinar com o brilho das velas.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência do Leo (um personagem criado por IA), usando o prompt deste modelo.</sub></details>
@@ -789,7 +789,7 @@ Cena 3: [1] coloca um prato de espaguete com manjericão fresco diante da câmer
 
 ```text
 Cena 1: Entardecer numa feira de Natal coberta de neve, com barracas de madeira e fios de luzes quentinhas: [1] e [2] caminham de braços dados em direção à câmera, cada um segurando uma caneca fumegante de vinho quente, rindo. Neve leve caindo.
-Cena 2: Plano fechado dos dois: [2] tira um floco de neve do cabelo de [1] e eles trocam um sorriso tranquilo, com as luzes da feira brilhando suavemente atrás deles.
+Cena 2: Plano fechado dos dois: [1] tem um floco de neve no cabelo, [2] tira o floco e eles trocam um sorriso tranquilo, com as luzes da feira brilhando suavemente atrás deles.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Vocês caminham de braços dados em direção à câmera e depois dividem um momento de perto, frente a frente, então cada um precisa de uma foto nítida de frente e um perfil; mostre o cabelo como você costuma usar, porque um floco de neve é tirado dele.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 8 fotos de referência de Mia e Leo (um elemento criado por IA), usando o prompt deste modelo.</sub></details>
@@ -827,7 +827,7 @@ Cena 2: [1] olha para a câmera com um sorriso caloroso e diz: "Merry Christmas,
 
 ```text
 Cena 1: Plano geral na hora dourada: [1] e [2] caminham descalços pela beira do mar de uma praia tranquila, em direção à câmera, conversando, com ondas suaves batendo nos pés.
-Cena 2: Plano médio de [1] e [2] rindo juntos, com o sol baixo e quente atrás deles, o cabelo balançando na brisa do mar.
+Cena 2: Plano médio: [1] e [2] riem juntos, com o sol baixo e quente atrás deles, o cabelo balançando na brisa do mar.
 Cena 3: [1] e [2] ficam lado a lado, vistos de costas, olhando o sol se pondo no mar. Aproximação lenta da câmera, céu laranja e quente.
 ```
 
@@ -866,7 +866,7 @@ Cena 3: Close-up enquanto [1] se vira por sobre o ombro em direção à câmera,
 <br clear="left">
 
 ```text
-Uma única tomada contínua com teleobjetiva, do outro lado da passarela escura de um desfile de moda, sem cortes. Luz de passarela quente, cor de âmbar, com profundidade de campo muito rasa. A cena abre no vestido: um vestido de tule branco com paetês passa bem perto da lente, fora de foco, e ocupa o quadro inteiro. Ao sair do quadro, ele revela [1] em seu lugar na primeira fila, da cintura para cima, olhando para o lado, para a passarela. Até a metade do clipe, a câmera avança devagar em direção ao rosto de [1], que continua olhando a passarela e pisca uma vez. Na metade do clipe, em um close fechado, [1] vira a cabeça e olha direto para a lente, com calma, lábios fechados, e sustenta o olhar. Depois a câmera recua rápido até o plano da cintura para cima e [1] dá um leve sorriso de lábios fechados. Nos últimos instantes, [1] volta a olhar a passarela. O restante da plateia veste preto, continua sentado e olha a passarela. Som: música de desfile lenta e grave, burburinho suave da plateia, cliques de câmera, o farfalhar do tule. Ninguém fala. Sem texto, legendas ou logotipos na imagem.
+Uma única tomada contínua com teleobjetiva, do outro lado da passarela escura de um desfile de moda, sem cortes. Luz de passarela quente, cor de âmbar, com profundidade de campo muito rasa. A cena abre no vestido: um vestido de tule branco com paetês passa bem perto da lente, fora de foco, e ocupa o quadro inteiro. Ao sair do quadro, ele revela [1] em seu lugar na primeira fila, da cintura para cima, olhando para o lado, para a passarela. Até a metade do clipe, a câmera avança devagar até enquadrar o rosto; [1] continua olhando a passarela e pisca uma vez. Na metade do clipe, em um close fechado, [1] vira a cabeça e olha direto para a lente, com calma, lábios fechados, e sustenta o olhar. Depois a câmera recua rápido até o plano da cintura para cima e [1] dá um leve sorriso de lábios fechados. Nos últimos instantes, [1] volta a olhar a passarela. O restante da plateia veste preto, continua sentado e olha a passarela. Som: música de desfile lenta e grave, burburinho suave da plateia, cliques de câmera, o farfalhar do tule. Ninguém fala. Sem texto, legendas ou logotipos na imagem.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>A câmera termina o avanço no seu rosto, então comece com uma foto nítida de frente, com luz uniforme. Adicione uma de três quartos, um close e uma foto em uma cadeira ou da cintura para cima com a roupa que você quer usar, todas sem óculos escuros.<br><br><sub>Feito com o RefVid no Muse Video 2 a partir de 4 fotos de referência da Amara (um sujeito criado por IA), em uma única tomada.</sub></details>
@@ -980,7 +980,7 @@ O visual de uma foto de festa de câmera descartável de 2004: uma festa de Hall
 
 ```text
 Cena 1: Plano médio numa rua enevoada à noite, sob um único poste piscando: [1] vestido de zumbi para o Halloween, com o rosto coberto por tinta espessa cinza-esverdeada, sombras escuras e fundas pintadas em volta dos olhos, sangue falso no canto da boca, uma camisa xadrez rasgada e manchada, caminhando devagar em direção à câmera com os braços rígidos. Luz azul fria, névoa se movendo.
-Cena 2: Close-up de [1], ainda com a tinta cinza-esverdeada de zumbi e o sangue falso, parando sob o poste, inclinando a cabeça e, em seguida, abrindo um sorriso para a câmera. Rosnado baixo, vento distante.
+Cena 2: Close-up: [1], ainda com a tinta cinza-esverdeada de zumbi e o sangue falso, para sob o poste, inclina a cabeça e, em seguida, abre um sorriso para a câmera. Rosnado baixo, vento distante.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Tinta cinza-esverdeada e sombras escuras cobrem seu rosto, então é a estrutura do rosto que mantém você reconhecível: use uma foto nítida de frente e uma de perfil em luz neutra, sem maquiagem nem óculos, porque a cena termina no seu sorriso.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência de Mia (um personagem criado por IA), com o prompt deste modelo.</sub></details>
@@ -998,7 +998,7 @@ Cena 2: Close-up de [1], ainda com a tinta cinza-esverdeada de zumbi e o sangue 
 <br clear="left">
 
 ```text
-Plano médio de [1] sentado num escritório moderno e iluminado, com plantas e uma janela ao fundo, olhando diretamente para a câmera e dizendo com um sorriso tranquilo: "Hi, I’m Leo — I help small brands tell their story on video." Luz natural suave.
+Plano médio: [1], em um escritório moderno e iluminado, com plantas e uma janela ao fundo, olha diretamente para a câmera e diz com um sorriso tranquilo: "Hi, I’m Leo — I help small brands tell their story on video." Luz natural suave.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Você fala direto para a câmera de uma mesa de escritório, então o que mais importa é uma foto nítida de frente, na altura dos olhos e com um sorriso tranquilo; inclua outra que mostre seus ombros e o tipo de roupa que você usa no trabalho.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência de Leo (um sujeito gerado por IA), com o prompt deste modelo.</sub></details>
@@ -1017,8 +1017,8 @@ Plano médio de [1] sentado num escritório moderno e iluminado, com plantas e u
 
 ```text
 Cena 1: Noite chuvosa em um café silencioso: [1] e [2] sentados frente a frente, numa mesa pequena, com o café intacto entre eles. Plano geral, luz melancólica da janela.
-Cena 2: Close em [1], olhar firme, dizendo baixinho: "You knew all along, didn’t you?"
-Cena 3: Close em [2], olhando para baixo e depois para cima, respondendo: "I was going to tell you tonight."
+Cena 2: Close: [1], olhar firme, diz baixinho: "You knew all along, didn’t you?"
+Cena 3: Close: [2] olha para baixo, depois para cima, e responde: "I was going to tell you tonight."
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Cada protagonista ganha um close fechado na sua fala, então use fotos nítidas de frente das duas pessoas, com expressão calma e séria em vez de um sorrisão; uma vista de três quartos de cada uma ajuda quando ficam frente a frente na mesa.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 8 fotos de referência de Mia e Leo (personagens criados por IA), com o prompt deste modelo.</sub></details>
@@ -1074,7 +1074,7 @@ Cena 2: [1] se vira para a câmera e comemora "Happy New Year!", com a taça erg
 <br clear="left">
 
 ```text
-Plano médio de [1] sentado à mesa de um estúdio de podcast, com microfone em braço articulado e fones de ouvido, luz quente de abajur e painéis acústicos ao fundo, inclinando-se para a frente e dizendo com um sorriso: "Welcome back to Small Brands, Big Stories."
+Plano médio: [1] à mesa de um estúdio de podcast, com microfone em braço articulado e fones de ouvido, luz quente de abajur e painéis acústicos ao fundo, inclina-se para a frente e diz com um sorriso: "Welcome back to Small Brands, Big Stories."
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>Os fones ficam sobre as orelhas e você se inclina para um microfone com braço articulado, então mostre bem a linha do cabelo e as orelhas numa foto de frente e inclua uma de três quartos; se você usa óculos no programa, use também nas fotos.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência do Leo (um protagonista gerado por IA), com o prompt deste modelo.</sub></details>
@@ -1129,7 +1129,7 @@ Cena 2: [1] se ergue devagar do pouso e encara a câmera de frente, com o vento 
 <br clear="left">
 
 ```text
-Plano médio fechado de [1] sentado num home office iluminado, olhando direto para a câmera, dizendo com um sorriso caloroso: "Here is the one thing I wish I had known sooner." Luz suave de janela, profundidade de campo rasa.
+Plano médio fechado: [1], em um home office iluminado, olha direto para a câmera e diz com um sorriso caloroso: "Here is the one thing I wish I had known sooner." Luz suave de janela, profundidade de campo rasa.
 ```
 
 <details><summary>Quais fotos funcionam melhor</summary><br>O apresentador fala direto para a lente em plano médio fechado, então rosto e boca carregam o clipe: use fotos de frente na altura dos olhos, sem óculos escuros nem mãos perto da boca, e uma com um sorriso natural.<br><br><sub>Feito com o RefVid no Kling 3.0 Omni a partir de 4 fotos de referência da Mia (uma pessoa criada por IA), com o prompt deste modelo.</sub></details>

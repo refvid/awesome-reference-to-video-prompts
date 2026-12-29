@@ -521,7 +521,7 @@ Plano 2: Acercamiento lento sobre [1] mientras la luz se asienta, con la etiquet
 
 ```text
 Plano 1: Video estilo selfie grabado a mano en una habitación luminosa de casa: [1] sostiene [2] junto a la cara, sonríe a la cámara del celular y dice: "Okay, I have to show you this one."
-Plano 2: Primer plano de [2] en la mano de [1], girándolo despacio para que la etiqueta mire a la cámara; después [1] mira de nuevo a la cámara y asiente. Luz natural de día.
+Plano 2: Primer plano: [1] sostiene [2] en la mano y lo gira despacio para que la etiqueta mire a la cámara; después [1] mira de nuevo a la cámara y asiente. Luz natural de día.
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>El presentador sostiene tu producto junto a su cara y luego lo gira en primer plano, así que aporta una foto frontal clara del presentador y una foto recta de la etiqueta; una imagen del producto en una mano ayuda a acertar con su tamaño.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 7 fotos de referencia de Mia y LUMEN (un sujeto creado con IA), con una versión anterior del prompt de esta plantilla.</sub></details>
@@ -1017,8 +1017,8 @@ Plano medio de [1] sentado en una oficina moderna y luminosa, con plantas y una 
 
 ```text
 Plano 1: Tarde lluviosa en una cafetería tranquila: [1] y [2] se sientan frente a frente en una mesa pequeña, con un café sin tocar entre ambos. Plano general, luz de ventana melancólica.
-Plano 2: Primer plano de [1], con la mirada firme, diciendo en voz baja: "You knew all along, didn’t you?"
-Plano 3: Primer plano de [2], mirando hacia abajo y luego hacia arriba, y respondiendo: "I was going to tell you tonight."
+Plano 2: Primer plano: [1], con la mirada firme, dice en voz baja: "You knew all along, didn’t you?"
+Plano 3: Primer plano: [2] mira hacia abajo, luego hacia arriba, y responde: "I was going to tell you tonight."
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>Cada protagonista tiene un primer plano cerrado para su frase, así que da de las dos personas fotos nítidas de frente con gesto tranquilo y serio en vez de una gran sonrisa; una vista de tres cuartos de cada una ayuda cuando se miran frente a frente en la mesa.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 8 fotos de referencia de Mia y Leo (un sujeto creado con IA), usando el prompt de esta plantilla.</sub></details>
@@ -1129,7 +1129,7 @@ Plano 2: [1] se alza despacio desde el aterrizaje y mira directamente a cámara,
 <br clear="left">
 
 ```text
-Plano medio cercano de [1] sentado en un luminoso despacho en casa, mirando directamente a cámara, que dice con una sonrisa cálida: "Here is the one thing I wish I had known sooner." Luz suave de ventana, profundidad de campo reducida.
+Plano medio cercano: [1] está sentado en un luminoso despacho en casa, mira directamente a cámara y dice con una sonrisa cálida: "Here is the one thing I wish I had known sooner." Luz suave de ventana, profundidad de campo reducida.
 ```
 
 <details><summary>Qué fotos funcionan mejor</summary><br>El presentador habla directamente a cámara en un plano medio corto, así que la cara y la boca sostienen el clip: usa fotos de frente a la altura de los ojos, sin gafas de sol ni manos cerca de la boca, y una con una sonrisa natural.<br><br><sub>Hecho con RefVid en Kling 3.0 Omni a partir de 4 fotos de referencia de Mia (un sujeto creado con IA), usando el prompt de esta plantilla.</sub></details>

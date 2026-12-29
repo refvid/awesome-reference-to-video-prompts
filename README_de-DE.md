@@ -173,7 +173,7 @@ Ein gemütliches Wohnzimmer am Abend: [1], genau wie auf den Bildern, steht bren
 <br clear="left">
 
 ```text
-Einstellung 1: Tiefe Verfolgungsfahrt seitlich von [1], während der Wagen zur goldenen Stunde eine kurvige Küstenstraße entlangfährt, das Meer und die Klippen dahinter, Sonnenlicht blitzt auf dem Lack.
+Einstellung 1: Tiefe Verfolgungsfahrt von der Seite: [1] fährt zur goldenen Stunde eine kurvige Küstenstraße entlang, das Meer und die Klippen dahinter, Sonnenlicht blitzt auf dem Lack.
 Einstellung 2: [1] fährt langsam nah an der Kamera auf derselben Straße vorbei, das warme Licht gleitet von vorne nach hinten über die Karosserie, dann fährt er weiter in Richtung Sonnenuntergang.
 ```
 
@@ -228,7 +228,7 @@ Nahaufnahme von Ohr und Kieferlinie einer Frau, das Haar hinters Ohr gestrichen,
 <br clear="left">
 
 ```text
-Einstellung 1: Makro in Zeitlupe: Das heiße Getränk oder Gericht, das mit [1] zubereitet wird, glänzend und dampfend, fließt in eine weiße Keramiktasse oder -schale, Dampf steigt im warmen Seitenlicht vor dunklem Hintergrund auf.
+Einstellung 1: Makro in Zeitlupe: Das heiße Getränk oder Gericht, für das [1] verwendet wurde, glänzend und dampfend, fließt in eine weiße Keramiktasse oder -schale, Dampf steigt im warmen Seitenlicht vor dunklem Hintergrund auf.
 Einstellung 2: [1] steht neben der dampfenden Tasse oder Schale auf einer Holztheke, ein paar seiner Zutaten liegen verstreut herum, die Kamera fährt langsam heran, bis das Etikett das ganze Bild füllt.
 ```
 
@@ -301,7 +301,7 @@ Ein ruhiges, sonniges Wohnzimmer: Die Kamera gleitet langsam an einer Sofalehne 
 <br clear="left">
 
 ```text
-Nahaufnahme: Eine Frauenhand mit zarter natürlicher Maniküre, die [1] trägt, ruht auf cremefarbener Seide und dreht sich langsam zur Kamera, [1] fängt im warmen Fensterlicht kleine Funken ein. Geringe Schärfentiefe, sanfte langsame Kamerafahrt nach vorn, elegant und natürlich.
+Nahaufnahme: Eine Frauenhand mit zarter natürlicher Maniküre ruht auf cremefarbener Seide und dreht sich langsam zur Kamera; an ihr sitzt [1] und fängt im warmen Fensterlicht kleine Funken ein. Geringe Schärfentiefe, sanfte langsame Kamerafahrt nach vorn, elegant und natürlich.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Das Stück wird an einer Hand getragen, die sich zur Kamera dreht, also zeig es aus dem Blickwinkel der Trägerin, dazu eine Seitenansicht von Ring- oder Armband und Fassung; ein Foto am Finger oder Handgelenk hilft, dass die Größe stimmt.<br><br><sub>Mit RefVid auf Kling 4 aus 4 Referenzfotos von HALO (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -337,7 +337,7 @@ Makro-Aufnahme: [1] liegt auf dunkelschwarzem Samt und dreht sich langsam, währ
 <br clear="left">
 
 ```text
-Makro: Die Mine von [1] gleitet über eine glatte cremefarbene Fläche und hinterlässt einen einzigen satten, glänzenden Swatch ihrer Farbe, dann fährt die Kamera hoch: [1] steht aufrecht neben dem Swatch in weichem Tageslicht, Farbe und Hülse gestochen scharf. Klarer Beauty-Werbestil, geringe Schärfentiefe.
+Makro: [1] gleitet mit der Mine über eine glatte cremefarbene Fläche und hinterlässt einen einzigen satten, glänzenden Swatch ihrer Farbe, dann fährt die Kamera hoch: [1] steht aufrecht neben dem Swatch in weichem Tageslicht, Farbe und Hülse gestochen scharf. Klarer Beauty-Werbestil, geringe Schärfentiefe.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Makroaufnahme beginnt mit der gleitenden Mine, also fotografiere den Lippenstift offen, mit scharfer Spitze und echtem Farbton; ergänze ein Foto der geschlossenen Hülse aufrecht stehend, so wie sie am Ende neben dem Swatch steht.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos von VELOUR (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -521,7 +521,7 @@ Einstellung 2: Langsame Fahrt auf [1] zu, während sich das Licht setzt, das Eti
 
 ```text
 Einstellung 1: Handgehaltenes Video im Selfie-Stil in einem hellen Zimmer zu Hause: [1] hält [2] neben das Gesicht, lächelt in die Handykamera und sagt: "Okay, I have to show you this one."
-Einstellung 2: Nahaufnahme von [2] in der Hand von [1], langsam gedreht, bis das Etikett zur Kamera zeigt; danach schaut [1] zurück in die Kamera und nickt. Natürliches Tageslicht.
+Einstellung 2: Nahaufnahme: [1] hält [2] in der Hand und dreht langsam, bis das Etikett zur Kamera zeigt; danach schaut [1] zurück in die Kamera und nickt. Natürliches Tageslicht.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Der Präsentator hält dein Produkt neben sein Gesicht und dreht es dann in Nahaufnahme. Gib also ein klares Frontalfoto des Präsentators und ein gerades Etikett-Foto des Produkts; ein Bild des Produkts in einer Hand hilft, die Größe zu treffen.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 7 Referenzfotos von Mia und LUMEN (ein KI-erzeugtes Motiv) erstellt, mit einer früheren Formulierung des Prompts dieser Vorlage.</sub></details>
@@ -632,7 +632,7 @@ Zeitlupe: [1] taucht in ein Becken mit kristallklarem Wasser vor einem sanften b
 <br clear="left">
 
 ```text
-Einstellung 1: Extreme Makroaufnahme: Ein einzelner glänzender Klecks der Formel von [1], in ihrer eigenen Farbe und Textur, landet auf einer glatten hellen Steinfläche und setzt sich langsam. Weiches Tageslicht, cremiger Hintergrund.
+Einstellung 1: Extreme Makroaufnahme: Ein einzelner glänzender Klecks der Formel, wie [1] sie enthält, in ihrer eigenen Farbe und Textur, landet auf einer glatten hellen Steinfläche und setzt sich langsam. Weiches Tageslicht, cremiger Hintergrund.
 Einstellung 2: [1] steht auf dem hellen Stein neben ein paar Stücken seines Hauptinhaltsstoffs, den sein Etikett nennt, im sanften Morgenlicht eines Fensters, die Kamera fährt langsam heran, bis das Etikett den Bildrahmen füllt.
 ```
 
@@ -651,8 +651,8 @@ Einstellung 2: [1] steht auf dem hellen Stein neben ein paar Stücken seines Hau
 <br clear="left">
 
 ```text
-Einstellung 1: Tiefe Kamera auf Knöchelhöhe, die neben einem Paar Füßen in [1] mitläuft, während sie zügig einen sonnigen Gehweg in der Stadt entlanggehen, Schatten von Passanten, geringe Schärfentiefe.
-Einstellung 2: Nahaufnahme von [1], wie sie mitten im Schritt auf dem Pflaster aufsetzen, etwas Staub wirbelt auf, die Kamera bremst neben ihnen ab.
+Einstellung 1: Tiefe Kamera auf Knöchelhöhe, die neben einem Paar Füßen mitläuft: Sie tragen [1] und gehen zügig einen sonnigen Gehweg in der Stadt entlang, Schatten von Passanten, geringe Schärfentiefe.
+Einstellung 2: Nahaufnahme: [1] mitten im Schritt beim Aufsetzen auf dem Pflaster, etwas Staub wirbelt auf, die Kamera bremst daneben ab.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die tiefe Kamera begleitet die Schuhe von der Seite und fängt dann einen beim Aufsetzen in Nahaufnahme ein. Am wichtigsten ist also das äußere Profil samt Sohlenkante; ein Foto des Paars am Fuß lässt Schritt und Sitz natürlich wirken.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 3 Referenzfotos von AERO 1 (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -688,7 +688,7 @@ Einstellung 2: Nahaufnahme von [1], wie sie mitten im Schritt auf dem Pflaster a
 <br clear="left">
 
 ```text
-Eine Frau in schlichtem weißem T-Shirt und heller Jeans geht durch einen sonnigen Markt unter freiem Himmel und trägt [1] über der Schulter, Beutel und Druck genau wie auf den Bildern. Die Kamera fährt auf Hüfthöhe nebenher, sodass die Vorderseite von [1] mittig und scharf bleibt und bei jedem Schritt sanft schwingt, ihr Gesicht außerhalb des Bildes. Licht der goldenen Stunde, geringe Schärfentiefe, Stil einer Lifestyle-Anzeige.
+Eine Frau in schlichtem weißem T-Shirt und heller Jeans geht durch einen sonnigen Markt unter freiem Himmel, über der Schulter hängt [1], Beutel und Druck genau wie auf den Bildern. Die Kamera fährt auf Hüfthöhe nebenher, sodass [1] mit der Vorderseite mittig und scharf bleibt und bei jedem Schritt sanft schwingt, ihr Gesicht außerhalb des Bildes. Licht der goldenen Stunde, geringe Schärfentiefe, Stil einer Lifestyle-Anzeige.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Der Beutel schwingt an der Hüfte, die Vorderseite zur Kamera, also füge ein flaches Frontalfoto hinzu, auf dem der ganze Druck scharf ist, dann eines über der Schulter, damit Henkellänge und Größe stimmen.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos des FIELD-Beutels (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -706,7 +706,7 @@ Eine Frau in schlichtem weißem T-Shirt und heller Jeans geht durch einen sonnig
 <br clear="left">
 
 ```text
-Extremes Makro von [1]: Die Kamera gleitet langsam über das Zifferblatt, während der Sekundenzeiger läuft und Licht über das polierte Gehäuse und die Stundenindizes wandert, dann zieht sie zurück und zeigt die ganze Uhr auf dunklem Leder. Warmes, gedämpftes Licht, geringe Schärfentiefe, luxuriöse Details.
+Extremes Makro: [1] füllt das Bild, die Kamera gleitet langsam über das Zifferblatt, während der Sekundenzeiger läuft und Licht über das polierte Gehäuse und die Stundenindizes wandert, dann zieht sie zurück und zeigt die ganze Uhr auf dunklem Leder. Warmes, gedämpftes Licht, geringe Schärfentiefe, luxuriöse Details.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Kamera beginnt ganz nah am Zifferblatt, also leg ein scharfes Foto von oben ohne Spiegelungen vor, auf dem Indizes, Zeiger und Logo lesbar sind; dazu eine Seitenansicht von Gehäuse und Krone und eines mit ausgelegtem Armband.<br><br><sub>Mit RefVid auf Kling 4 aus 2 Referenzfotos von ATLAS (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -750,7 +750,7 @@ Einstellung 3: Das Auto parkt bei Sonnenuntergang an einem Aussichtspunkt auf de
 <br clear="left">
 
 ```text
-Halbnahe Aufnahme von [1] in einem gemütlichen Wohnzimmer, die eine kleine Torte mit brennenden Kerzen zur Kamera hält, dann lächelt und herzlich sagt: "Happy birthday! I hope this year is your best one yet." Warmes Abendlicht, Lichterkette im Hintergrund.
+Halbnahe Aufnahme: [1] hält in einem gemütlichen Wohnzimmer eine kleine Torte mit brennenden Kerzen zur Kamera, lächelt dann und sagt herzlich: "Happy birthday! I hope this year is your best one yet." Warmes Abendlicht, Lichterkette im Hintergrund.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Es ist eine einzige halbnahe Einstellung, in der du über einer Kerzentorte sprichst, also passt ein scharfes Foto von vorn, auf Brusthöhe gerahmt, am besten; warmes Innenlicht darauf hilft, dass dein Hautton zum Kerzenschein passt.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 4 Referenzfotos von Leo (ein KI-generiertes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -827,7 +827,7 @@ Einstellung 2: [1] blickt mit warmem Lächeln in die Kamera und sagt: "Merry Chr
 
 ```text
 Einstellung 1: Weite Einstellung in der goldenen Stunde: [1] und [2] gehen barfuß am Wasserrand eines ruhigen Strandes auf die Kamera zu, sie reden, sanfte Wellen umspülen ihre Füße.
-Einstellung 2: Halbnahe Einstellung von [1] und [2], die zusammen lachen, die warme tiefe Sonne hinter ihnen, die Haare wehen im Meereswind.
+Einstellung 2: Halbnahe Einstellung: [1] und [2] lachen zusammen, die warme tiefe Sonne hinter ihnen, die Haare wehen im Meereswind.
 Einstellung 3: [1] und [2] stehen nebeneinander, von hinten gesehen, und blicken auf die Sonne, die ins Meer sinkt. Langsame Kamerafahrt auf sie zu, warmer orangefarbener Himmel.
 ```
 
@@ -866,7 +866,7 @@ Einstellung 3: Nahaufnahme, wie sich [1] über die Schulter zur Kamera dreht, mi
 <br clear="left">
 
 ```text
-Eine einzige durchgehende Teleaufnahme quer über den dunklen Laufsteg einer Modenschau, keine Schnitte. Warmes, bernsteinfarbenes Laufsteglicht, sehr geringe Schärfentiefe. Den Anfang macht das Kleid: Ein weißes Tüllkleid mit Pailletten zieht ganz dicht an der Linse vorbei, unscharf, und füllt das gesamte Bild. Während es das Bild verlässt, gibt es den Blick auf [1] frei, sitzend in der ersten Reihe, ab der Taille zu sehen, die Augen seitlich auf den Laufsteg gerichtet. Bis zur Mitte des Clips fährt die Kamera langsam auf das Gesicht von [1] zu, der Blick bleibt auf dem Laufsteg, einmal Blinzeln. In der Mitte des Clips, in enger Nahaufnahme, dreht [1] den Kopf und schaut direkt in die Linse, ruhig, mit geschlossenen Lippen, und hält den Blick. Dann zoomt die Kamera schnell zurück bis zur Ansicht ab der Taille, und [1] lächelt leicht mit geschlossenen Lippen. In den letzten Augenblicken schaut [1] wieder auf den Laufsteg. Die anderen Gäste tragen Schwarz, bleiben sitzen und schauen auf den Laufsteg. Ton: langsame, tiefe Laufstegmusik, leises Gemurmel im Publikum, Kameraverschlüsse, das Rascheln von Tüll. Niemand spricht. Kein Text, keine Untertitel und keine Logos im Bild.
+Eine einzige durchgehende Teleaufnahme quer über den dunklen Laufsteg einer Modenschau, keine Schnitte. Warmes, bernsteinfarbenes Laufsteglicht, sehr geringe Schärfentiefe. Den Anfang macht das Kleid: Ein weißes Tüllkleid mit Pailletten zieht ganz dicht an der Linse vorbei, unscharf, und füllt das gesamte Bild. Während es das Bild verlässt, gibt es den Blick auf [1] frei, sitzend in der ersten Reihe, ab der Taille zu sehen, die Augen seitlich auf den Laufsteg gerichtet. Bis zur Mitte des Clips fährt die Kamera langsam auf [1] zu, bis nah ans Gesicht, der Blick bleibt auf dem Laufsteg, einmal Blinzeln. In der Mitte des Clips, in enger Nahaufnahme, dreht [1] den Kopf und schaut direkt in die Linse, ruhig, mit geschlossenen Lippen, und hält den Blick. Dann zoomt die Kamera schnell zurück bis zur Ansicht ab der Taille, und [1] lächelt leicht mit geschlossenen Lippen. In den letzten Augenblicken schaut [1] wieder auf den Laufsteg. Die anderen Gäste tragen Schwarz, bleiben sitzen und schauen auf den Laufsteg. Ton: langsame, tiefe Laufstegmusik, leises Gemurmel im Publikum, Kameraverschlüsse, das Rascheln von Tüll. Niemand spricht. Kein Text, keine Untertitel und keine Logos im Bild.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Heranfahrt der Kamera endet auf deinem Gesicht, also beginne mit einem scharfen Foto von vorn bei gleichmäßigem Licht. Ergänze eine Dreiviertelansicht, eine Nahaufnahme und ein Foto im Sitzen oder ab der Taille in dem Outfit, das du tragen willst, alle ohne Sonnenbrille.<br><br><sub>Mit RefVid auf Muse Video 2 erstellt, aus 4 Referenzfotos von Amara (ein KI-generiertes Motiv), gleich im ersten Versuch.</sub></details>
@@ -980,7 +980,7 @@ Der Look eines Partyfotos aus einer Einwegkamera von 2004: eine nächtliche Hall
 
 ```text
 Einstellung 1: Halbnahe Einstellung auf einer nebligen Straße bei Nacht unter einer flackernden Straßenlaterne: [1] als Zombie für Halloween gekleidet, das Gesicht dick mit graugrüner Gesichtsfarbe bemalt, dunkle, eingefallene Schatten um die Augen, Kunstblut in einem Mundwinkel, ein zerrissenes und verschmutztes Flanellhemd, schlurft mit steifen Armen langsam auf die Kamera zu. Kaltes blaues Licht, treibender Nebel.
-Einstellung 2: Nahaufnahme von [1], noch in der graugrünen Zombie-Gesichtsfarbe und mit Kunstblut, bleibt unter der Laterne stehen, neigt den Kopf und grinst dann in die Kamera. Tiefes Knurren, entfernter Wind.
+Einstellung 2: Nahaufnahme: [1], noch in der graugrünen Zombie-Gesichtsfarbe und mit Kunstblut, bleibt unter der Laterne stehen, neigt den Kopf und grinst dann in die Kamera. Tiefes Knurren, entfernter Wind.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Graugrüne Farbe und dunkle Schatten bedecken dein Gesicht, also macht dich vor allem die Gesichtsform erkennbar: nimm ein scharfes Foto von vorn und eine Seitenansicht in schlichtem Licht, ohne Make-up oder Brille, denn am Ende grinst du in die Kamera.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 4 Referenzfotos von Mia (ein KI-generiertes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -998,7 +998,7 @@ Einstellung 2: Nahaufnahme von [1], noch in der graugrünen Zombie-Gesichtsfarbe
 <br clear="left">
 
 ```text
-Halbnahe Einstellung von [1], das in einem hellen, modernen Büro mit Pflanzen und einem Fenster im Hintergrund sitzt, direkt in die Kamera blickt und mit ruhigem Lächeln sagt: "Hi, I’m Leo — I help small brands tell their story on video." Weiches Tageslicht.
+Halbnahe Einstellung: [1] sitzt in einem hellen, modernen Büro mit Pflanzen und einem Fenster im Hintergrund, blickt direkt in die Kamera und sagt mit ruhigem Lächeln: "Hi, I’m Leo — I help small brands tell their story on video." Weiches Tageslicht.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Du sprichst vom Schreibtisch aus direkt in die Kamera, deshalb zählt vor allem ein scharfes Foto frontal auf Augenhöhe mit entspanntem Lächeln; ergänze eines, das deine Schultern und ein Oberteil zeigt, wie du es im Job trägst.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 4 Referenzfotos von Leo (ein KI-erstelltes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -1017,8 +1017,8 @@ Halbnahe Einstellung von [1], das in einem hellen, modernen Büro mit Pflanzen u
 
 ```text
 Einstellung 1: Regnerischer Abend in einem ruhigen Café: [1] und [2] sitzen sich an einem kleinen Tisch gegenüber, der unberührte Kaffee steht zwischen ihnen. Totale, stimmungsvolles Fensterlicht.
-Einstellung 2: Nahaufnahme von [1], der Blick ruhig, leise sagend: "You knew all along, didn’t you?"
-Einstellung 3: Nahaufnahme von [2], der nach unten schaut, dann aufsieht und antwortet: "I was going to tell you tonight."
+Einstellung 2: Nahaufnahme: [1], der Blick ruhig, sagt leise: "You knew all along, didn’t you?"
+Einstellung 3: Nahaufnahme: [2] schaut nach unten, sieht dann auf und antwortet: "I was going to tell you tonight."
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Jede Hauptfigur bekommt für ihren Satz eine enge Nahaufnahme, also gib beiden Personen scharfe Frontalfotos mit ruhigem, ernstem Blick statt breitem Grinsen; eine Dreiviertelansicht von jeder hilft, wenn sie sich am Tisch gegenübersitzen.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 8 Referenzfotos von Mia und Leo (ein KI-generiertes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -1074,7 +1074,7 @@ Einstellung 2: [1] dreht sich zur Kamera und jubelt "Happy New Year!", das Glas 
 <br clear="left">
 
 ```text
-Halbnahe Einstellung von [1] an einem Podcast-Studiotisch mit einem Mikrofon an einem Schwenkarm und aufgesetzten Kopfhörern, warmes Lampenlicht und Akustikpaneele im Hintergrund, beugt sich vor und sagt lächelnd: "Welcome back to Small Brands, Big Stories."
+Halbnahe Einstellung: [1] sitzt an einem Podcast-Studiotisch mit einem Mikrofon an einem Schwenkarm und aufgesetzten Kopfhörern, warmes Lampenlicht und Akustikpaneele im Hintergrund, beugt sich vor und sagt lächelnd: "Welcome back to Small Brands, Big Stories."
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Kopfhörer sitzen über deinen Ohren und du beugst dich zum Mikrofonarm vor, also zeig Haaransatz und Ohren klar auf einem Frontalfoto und ergänze eine Dreiviertelansicht; trägst du in deiner Show eine Brille, trag sie auch auf den Fotos.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 4 Referenzfotos von Leo (ein KI-erzeugtes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>
@@ -1129,7 +1129,7 @@ Einstellung 2: [1] richtet sich langsam aus der Landung auf und blickt direkt in
 <br clear="left">
 
 ```text
-Halbnahe Aufnahme von [1], sitzend in einem hellen Heimbüro, blickt direkt in die Kamera und sagt mit warmem Lächeln: "Here is the one thing I wish I had known sooner." Weiches Fensterlicht, geringe Schärfentiefe.
+Halbnahe Aufnahme: [1] sitzt in einem hellen Heimbüro, blickt direkt in die Kamera und sagt mit warmem Lächeln: "Here is the one thing I wish I had known sooner." Weiches Fensterlicht, geringe Schärfentiefe.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Der Presenter spricht in einer nahen Einstellung direkt in die Linse, Gesicht und Mund tragen also den Clip: Nimm Frontalfotos auf Augenhöhe, ohne Sonnenbrille und ohne Hände am Mund, und eines mit natürlichem Lächeln.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 4 Referenzfotos von Mia (ein KI-generiertes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -1212,7 +1212,7 @@ Dein eigener Hund oder deine Katze, in jeder Einstellung dasselbe Tier.
 <br clear="left">
 
 ```text
-In einer kleinen Gesangskabine eines Musikstudios mit dunklen Akustikschaumwänden und warmem orangem Licht, zwischen ihnen ein Gesangsmikrofon auf einem Ständer. [1] steht mit Kopfhörern und Hoodie neben dem Hund [2], der mit einer winzigen Goldkette auf einem hohen Hocker sitzt und zu einem harten Hip-Hop-Beat mit dem Kopf wippt. [1] rappt in die Kamera: "Me and my dog, yeah we run this block." Dann beugt sich der Hund [2] zum Mikrofon und rappt mit rauer Cartoon-Stimme zurück, das Maul bewegt sich zu den Worten: "Treats on the table and we never stop." [1] lacht. Statische vertikale Halbtotale.
+In einer kleinen Gesangskabine eines Musikstudios mit dunklen Akustikschaumwänden und warmem orangem Licht, zwischen ihnen ein Gesangsmikrofon auf einem Ständer. [1] steht mit Kopfhörern und Hoodie am Mikrofon; daneben sitzt [2] mit einer winzigen Goldkette um den Hundehals auf einem hohen Hocker und wippt zu einem harten Hip-Hop-Beat mit dem Kopf. [1] rappt in die Kamera: "Me and my dog, yeah we run this block." Dann beugt sich [2] zum Mikrofon und rappt mit rauer Cartoon-Stimme zurück, das Maul bewegt sich zu den Worten: "Treats on the table and we never stop." [1] lacht. Statische vertikale Halbtotale.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Dein Hund rappt mit bewegtem Maul ins Mikrofon, also zählt ein scharfes Foto seines Kopfes von vorn, mit Schnauze und Zeichnung in klarem Licht, am meisten; für dich passt ein Foto von vorn auf Stehhöhe zur Kabine.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt aus 8 Referenzfotos von Leo und Biscuit (ein KI-erzeugtes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -1342,7 +1342,7 @@ Einstellung 2: Nahaufnahme im selben Wohnzimmer, der beleuchtete Weihnachtsbaum 
 <br clear="left">
 
 ```text
-[1] und [2] sitzen nebeneinander auf einem weichen grauen Sofa mit Kissen in einem gemütlichen Wohnzimmer, wie ein Familienporträt; [2] schaut zu [1] hinüber, dann blicken beide direkt in die Kamera. Warmes Lampenlicht, sanfte Kamerafahrt auf das Motiv zu.
+[1] und [2] sitzen nebeneinander auf einem weichen grauen Sofa mit Kissen in einem gemütlichen Wohnzimmer, wie ein Familienporträt; [2] schaut kurz zur Seite, wo [1] sitzt, dann blicken beide direkt in die Kamera. Warmes Lampenlicht, sanfte Kamerafahrt auf das Motiv zu.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Zwei Tiere teilen sich ein Sofa, also muss das Studio sie auseinanderhalten: gib jedem ein Frontalfoto und eines, das seine Größe neben etwas Vertrautem zeigt, damit das größere nebeneinander sitzend auch größer bleibt.<br><br><sub>Mit RefVid auf Kling 3.0 Omni erstellt, aus 8 Referenzfotos von Biscuit und Miso (ein KI-erstelltes Motiv), mit dem Prompt dieser Vorlage.</sub></details>
@@ -1533,7 +1533,7 @@ Tilt-Shift-Miniatur-Diorama eines winzigen Stadtplatzes mit Modellbäumen, Stra�
 
 ```text
 Einstellung 1: [1] auf einem kleinen runden Drehteller in einer dunklen Vitrine mit weichem Spotlight, die sich langsam einmal vollständig dreht. Saubere Spiegelungen auf dem Glasboden.
-Einstellung 2: Makro-Nahaufnahme von [1]s Gesicht und bemalten Details, das Licht gleitet darüber, geringe Tiefenschärfe.
+Einstellung 2: Makro-Nahaufnahme: [1] mit Gesicht und bemalten Details groß im Bild, das Licht gleitet darüber, geringe Tiefenschärfe.
 ```
 
 <details><summary>Welche Fotos am besten funktionieren</summary><br>Die Figur dreht sich einmal ganz herum, bevor die Kamera an ihr Gesicht heranfährt, also zeig Rücken und beide Seiten ebenso wie die Front und ergänze ein Nahfoto der Gesichtsbemalung, auf dem kleine Details scharf sind.<br><br><sub>Mit RefVid auf Kling 3.0 Omni aus 4 Referenzfotos von Pip (ein KI-generiertes Motiv) erstellt, mit dem Prompt dieser Vorlage.</sub></details>

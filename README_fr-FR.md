@@ -521,7 +521,7 @@ Plan 2: Lent travelling avant sur [1] pendant que la lumière se stabilise, l'é
 
 ```text
 Plan 1: Vidéo tenue à la main, façon selfie, dans une pièce lumineuse de la maison : [1] tient [2] à côté de son visage, sourit à la caméra du téléphone et dit : "Okay, I have to show you this one."
-Plan 2: Gros plan de [2] dans la main de [1], tourné lentement pour que l'étiquette fasse face à la caméra ; puis [1] regarde à nouveau la caméra et hoche la tête. Lumière naturelle du jour.
+Plan 2: Gros plan : [1] tient [2] dans la main et le tourne lentement pour que l'étiquette fasse face à la caméra ; puis [1] regarde à nouveau la caméra et hoche la tête. Lumière naturelle du jour.
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>Le présentateur tient votre produit à côté de son visage, puis le fait tourner en gros plan : donnez une photo de face bien nette du présentateur et une photo de l’étiquette prise bien droite ; une photo du produit en main aide à respecter sa taille.<br><br><sub>Réalisé avec RefVid sur Kling 3.0 Omni à partir de 7 photos de référence de Mia et LUMEN (un sujet généré par IA), avec une version antérieure du prompt de ce modèle.</sub></details>
@@ -1129,7 +1129,7 @@ Plan 2: [1] se redresse lentement après l'impact et regarde droit dans la camé
 <br clear="left">
 
 ```text
-Plan américain serré de [1] assis dans un bureau à domicile lumineux, regardant droit vers la caméra, qui dit avec un sourire chaleureux : "Here is the one thing I wish I had known sooner." Lumière douce de fenêtre, faible profondeur de champ.
+Plan américain serré : [1] est assis dans un bureau à domicile lumineux, regarde droit vers la caméra et dit avec un sourire chaleureux : "Here is the one thing I wish I had known sooner." Lumière douce de fenêtre, faible profondeur de champ.
 ```
 
 <details><summary>Les photos qui marchent le mieux</summary><br>Le présentateur parle droit dans l’objectif en plan rapproché, le visage et la bouche portent donc tout le clip : prenez des photos de face à hauteur d’yeux, sans lunettes de soleil ni main près de la bouche, dont une avec un sourire naturel.<br><br><sub>Réalisé avec RefVid sur Kling 3.0 Omni à partir de 4 photos de référence de Mia (un sujet créé par IA), avec le prompt de ce modèle.</sub></details>
